@@ -1,0 +1,4298 @@
+[
+  {
+    "path": "Engines/D3D9.zme",
+    "sha256": "1f222c08373b0dbc93fe2d99f05e0e049d2fd3c923e0664f9418477a34d94e73",
+    "bytes": 65536,
+    "machine": 332,
+    "entry_rva": 30592,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 30339,
+        "file_offset": 4096,
+        "file_size": 32768
+      },
+      {
+        "name": ".rdata",
+        "rva": 36864,
+        "virtual_size": 14150,
+        "file_offset": 36864,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 53248,
+        "virtual_size": 1820,
+        "file_offset": 53248,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 57344,
+        "virtual_size": 1848,
+        "file_offset": 57344,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 61440,
+        "virtual_size": 3940,
+        "file_offset": 61440,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 46948,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 57344,
+        "size": 1848
+      },
+      {
+        "index": 5,
+        "rva": 61440,
+        "size": 2916
+      },
+      {
+        "index": 10,
+        "rva": 42048,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 36864,
+        "size": 740
+      }
+    ]
+  },
+  {
+    "path": "Filters/3ds.zmf",
+    "sha256": "8d0fbd7cae977037fd3ea82c46e1c587c5312c87cb0fa371f3aa28003bff1422",
+    "bytes": 102400,
+    "machine": 332,
+    "entry_rva": 57748,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 61435,
+        "file_offset": 4096,
+        "file_size": 61440
+      },
+      {
+        "name": ".rdata",
+        "rva": 65536,
+        "virtual_size": 18020,
+        "file_offset": 65536,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 86016,
+        "virtual_size": 1920,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 90112,
+        "virtual_size": 1384,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 94208,
+        "virtual_size": 5228,
+        "file_offset": 94208,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 76516,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 90112,
+        "size": 1384
+      },
+      {
+        "index": 5,
+        "rva": 94208,
+        "size": 4112
+      },
+      {
+        "index": 10,
+        "rva": 68712,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 65536,
+        "size": 1028
+      }
+    ]
+  },
+  {
+    "path": "Filters/BattleField2.zmf",
+    "sha256": "f0cbebfa9880bc9a5b16dbe773e2ee7ecffcc3c31ce8a0904e556f200605e8fb",
+    "bytes": 53248,
+    "machine": 332,
+    "entry_rva": 24310,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 24219,
+        "file_offset": 4096,
+        "file_size": 24576
+      },
+      {
+        "name": ".rdata",
+        "rva": 28672,
+        "virtual_size": 9444,
+        "file_offset": 28672,
+        "file_size": 12288
+      },
+      {
+        "name": ".data",
+        "rva": 40960,
+        "virtual_size": 1388,
+        "file_offset": 40960,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 45056,
+        "virtual_size": 1124,
+        "file_offset": 45056,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 49152,
+        "virtual_size": 2966,
+        "file_offset": 49152,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 34148,
+        "size": 120
+      },
+      {
+        "index": 2,
+        "rva": 45056,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 49152,
+        "size": 1988
+      },
+      {
+        "index": 10,
+        "rva": 30360,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 28672,
+        "size": 452
+      }
+    ]
+  },
+  {
+    "path": "Filters/ClippingPointVRT.zmf",
+    "sha256": "50722026a5bf6921608d1ee541780fa565cef6ac2cd15494d2b54a5ede655ff4",
+    "bytes": 94208,
+    "machine": 332,
+    "entry_rva": 51514,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 52852,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 18060,
+        "file_offset": 57344,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 77824,
+        "virtual_size": 1792,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 81920,
+        "virtual_size": 1372,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 86016,
+        "virtual_size": 5598,
+        "file_offset": 86016,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 68396,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 81920,
+        "size": 1372
+      },
+      {
+        "index": 5,
+        "rva": 86016,
+        "size": 4012
+      },
+      {
+        "index": 10,
+        "rva": 62464,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 1060
+      }
+    ]
+  },
+  {
+    "path": "Filters/ConvoyPMG.zmf",
+    "sha256": "efab0dfbefdea7a34ef6348d4ed9c44460e49adb47accf1aeb60f6328e1bba5a",
+    "bytes": 135168,
+    "machine": 332,
+    "entry_rva": 71282,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 75597,
+        "file_offset": 4096,
+        "file_size": 77824
+      },
+      {
+        "name": ".rdata",
+        "rva": 81920,
+        "virtual_size": 20478,
+        "file_offset": 81920,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 102400,
+        "virtual_size": 2632,
+        "file_offset": 102400,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 106496,
+        "virtual_size": 15260,
+        "file_offset": 106496,
+        "file_size": 16384
+      },
+      {
+        "name": ".reloc",
+        "rva": 122880,
+        "virtual_size": 10666,
+        "file_offset": 122880,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 94748,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 106496,
+        "size": 15260
+      },
+      {
+        "index": 5,
+        "rva": 122880,
+        "size": 5120
+      },
+      {
+        "index": 10,
+        "rva": 86824,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 81920,
+        "size": 1124
+      }
+    ]
+  },
+  {
+    "path": "Filters/Emergency3_v3o.zmf",
+    "sha256": "b65f8d898b74f266d0f4bea887a4df2dad444d067c00344eae974f863d3a36ad",
+    "bytes": 57344,
+    "machine": 332,
+    "entry_rva": 25841,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 25821,
+        "file_offset": 4096,
+        "file_size": 28672
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "virtual_size": 10532,
+        "file_offset": 32768,
+        "file_size": 12288
+      },
+      {
+        "name": ".data",
+        "rva": 45056,
+        "virtual_size": 1392,
+        "file_offset": 45056,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 49152,
+        "virtual_size": 1124,
+        "file_offset": 49152,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 53248,
+        "virtual_size": 3168,
+        "file_offset": 53248,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 39180,
+        "size": 120
+      },
+      {
+        "index": 2,
+        "rva": 49152,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 53248,
+        "size": 2140
+      },
+      {
+        "index": 10,
+        "rva": 35384,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 32768,
+        "size": 468
+      }
+    ]
+  },
+  {
+    "path": "Filters/FlatOut.zmf",
+    "sha256": "6bdf7accfd6101d2351b4a41397934e5102b24c32f9efd99a3626bc07952ebe0",
+    "bytes": 98304,
+    "machine": 332,
+    "entry_rva": 53928,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 55851,
+        "file_offset": 4096,
+        "file_size": 57344
+      },
+      {
+        "name": ".rdata",
+        "rva": 61440,
+        "virtual_size": 16998,
+        "file_offset": 61440,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 81920,
+        "virtual_size": 1916,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 86016,
+        "virtual_size": 1664,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 90112,
+        "virtual_size": 5012,
+        "file_offset": 90112,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 71892,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 86016,
+        "size": 1664
+      },
+      {
+        "index": 5,
+        "rva": 90112,
+        "size": 3880
+      },
+      {
+        "index": 10,
+        "rva": 65144,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 61440,
+        "size": 976
+      }
+    ]
+  },
+  {
+    "path": "Filters/GTAIV.zmf",
+    "sha256": "5bf4c2a4f83e5987941bb7001dd308e4176f5b18f49bd7b371dc474ad4fe8dd7",
+    "bytes": 221184,
+    "machine": 332,
+    "entry_rva": 153617,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 160762,
+        "file_offset": 4096,
+        "file_size": 163840
+      },
+      {
+        "name": ".rdata",
+        "rva": 167936,
+        "virtual_size": 29402,
+        "file_offset": 167936,
+        "file_size": 32768
+      },
+      {
+        "name": ".data",
+        "rva": 200704,
+        "virtual_size": 3728,
+        "file_offset": 200704,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 204800,
+        "virtual_size": 1968,
+        "file_offset": 204800,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 208896,
+        "virtual_size": 10840,
+        "file_offset": 208896,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 188708,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 204800,
+        "size": 1968
+      },
+      {
+        "index": 5,
+        "rva": 208896,
+        "size": 9144
+      },
+      {
+        "index": 10,
+        "rva": 177312,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 167936,
+        "size": 1208
+      }
+    ]
+  },
+  {
+    "path": "Filters/GTA_SanAndreas_DFF.zmf",
+    "sha256": "a2b31650b510ed0b75c5202d0caa62592454c73e5b997f182c864215074d62fd",
+    "bytes": 139264,
+    "machine": 332,
+    "entry_rva": 85969,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 90384,
+        "file_offset": 4096,
+        "file_size": 94208
+      },
+      {
+        "name": ".rdata",
+        "rva": 98304,
+        "virtual_size": 21720,
+        "file_offset": 98304,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 122880,
+        "virtual_size": 2384,
+        "file_offset": 122880,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 126976,
+        "virtual_size": 2256,
+        "file_offset": 126976,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 131072,
+        "virtual_size": 6324,
+        "file_offset": 131072,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 112804,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 126976,
+        "size": 2256
+      },
+      {
+        "index": 5,
+        "rva": 131072,
+        "size": 5100
+      },
+      {
+        "index": 10,
+        "rva": 103800,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 98304,
+        "size": 1064
+      }
+    ]
+  },
+  {
+    "path": "Filters/Juiced2.zmf",
+    "sha256": "3eb024f3b4a27c54491f93b592fcdd0c3b843ee4acd5e027bb108ad670bc2bff",
+    "bytes": 69632,
+    "machine": 332,
+    "entry_rva": 32214,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 32837,
+        "file_offset": 4096,
+        "file_size": 36864
+      },
+      {
+        "name": ".rdata",
+        "rva": 40960,
+        "virtual_size": 13964,
+        "file_offset": 40960,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 57344,
+        "virtual_size": 1676,
+        "file_offset": 57344,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 61440,
+        "virtual_size": 1632,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 65536,
+        "virtual_size": 4002,
+        "file_offset": 65536,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 49500,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 61440,
+        "size": 1632
+      },
+      {
+        "index": 5,
+        "rva": 65536,
+        "size": 2964
+      },
+      {
+        "index": 10,
+        "rva": 44120,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 40960,
+        "size": 880
+      }
+    ]
+  },
+  {
+    "path": "Filters/LockOn.zmf",
+    "sha256": "171d0cafe08154206c14de46de012db488c10ebfe30641a5885ad2c67ab66b47",
+    "bytes": 94208,
+    "machine": 332,
+    "entry_rva": 48195,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 50155,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 17536,
+        "file_offset": 57344,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 77824,
+        "virtual_size": 2628,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 81920,
+        "virtual_size": 1716,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 86016,
+        "virtual_size": 5366,
+        "file_offset": 86016,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 69116,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 81920,
+        "size": 1716
+      },
+      {
+        "index": 5,
+        "rva": 86016,
+        "size": 4148
+      },
+      {
+        "index": 10,
+        "rva": 61000,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 892
+      }
+    ]
+  },
+  {
+    "path": "Filters/MotoGranPri2.zmf",
+    "sha256": "0e81443e65edd87f5dbb8f87d76aab69cb3a9d3c975634dfdcb9f78733722ed0",
+    "bytes": 81920,
+    "machine": 332,
+    "entry_rva": 43068,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 44141,
+        "file_offset": 4096,
+        "file_size": 45056
+      },
+      {
+        "name": ".rdata",
+        "rva": 49152,
+        "virtual_size": 15530,
+        "file_offset": 49152,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 65536,
+        "virtual_size": 2260,
+        "file_offset": 65536,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 69632,
+        "virtual_size": 1708,
+        "file_offset": 69632,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 73728,
+        "virtual_size": 4474,
+        "file_offset": 73728,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 58580,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 69632,
+        "size": 1708
+      },
+      {
+        "index": 5,
+        "rva": 73728,
+        "size": 3400
+      },
+      {
+        "index": 10,
+        "rva": 52576,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 49152,
+        "size": 940
+      }
+    ]
+  },
+  {
+    "path": "Filters/NFSCarbon.zmf",
+    "sha256": "40bcf3d634e74d9a8f24c80ee13aad778eac70bfd2394bafb6fbf8734482c37a",
+    "bytes": 90112,
+    "machine": 332,
+    "entry_rva": 43686,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 45284,
+        "file_offset": 4096,
+        "file_size": 49152
+      },
+      {
+        "name": ".rdata",
+        "rva": 53248,
+        "virtual_size": 17884,
+        "file_offset": 53248,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 73728,
+        "virtual_size": 2900,
+        "file_offset": 73728,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 77824,
+        "virtual_size": 1280,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 81920,
+        "virtual_size": 5134,
+        "file_offset": 81920,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 65188,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 77824,
+        "size": 1280
+      },
+      {
+        "index": 5,
+        "rva": 81920,
+        "size": 3948
+      },
+      {
+        "index": 10,
+        "rva": 58648,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 53248,
+        "size": 928
+      }
+    ]
+  },
+  {
+    "path": "Filters/NFSHotPursuit2010.zmf",
+    "sha256": "b51e7ce96d2bc9b71aa01a9d5aac35a0a5216b7607757c8427bf3ad4c88aee19",
+    "bytes": 77824,
+    "machine": 332,
+    "entry_rva": 36853,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 37300,
+        "file_offset": 4096,
+        "file_size": 40960
+      },
+      {
+        "name": ".rdata",
+        "rva": 45056,
+        "virtual_size": 13308,
+        "file_offset": 45056,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 61440,
+        "virtual_size": 1952,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 65536,
+        "virtual_size": 1260,
+        "file_offset": 65536,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 69632,
+        "virtual_size": 4434,
+        "file_offset": 69632,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 53224,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 65536,
+        "size": 1260
+      },
+      {
+        "index": 5,
+        "rva": 69632,
+        "size": 3024
+      },
+      {
+        "index": 10,
+        "rva": 47832,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 45056,
+        "size": 836
+      }
+    ]
+  },
+  {
+    "path": "Filters/NFSShift.zmf",
+    "sha256": "1d5f22e11ea0baf64b67069bc8beae8f49a32a92c0b7faa177c7afb17aa435c4",
+    "bytes": 159744,
+    "machine": 332,
+    "entry_rva": 94450,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 98980,
+        "file_offset": 4096,
+        "file_size": 102400
+      },
+      {
+        "name": ".rdata",
+        "rva": 106496,
+        "virtual_size": 24962,
+        "file_offset": 106496,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 135168,
+        "virtual_size": 13416,
+        "file_offset": 135168,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 151552,
+        "virtual_size": 2064,
+        "file_offset": 143360,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 155648,
+        "virtual_size": 8706,
+        "file_offset": 147456,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 123228,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 151552,
+        "size": 2064
+      },
+      {
+        "index": 5,
+        "rva": 155648,
+        "size": 7192
+      },
+      {
+        "index": 10,
+        "rva": 114432,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 106496,
+        "size": 1176
+      }
+    ]
+  },
+  {
+    "path": "Filters/PSM.zmf",
+    "sha256": "ffd8b3f3b74eec3a7ac8f64c2156e5ddd2c7380a05d4ac1c35b38d24a8b1f9ed",
+    "bytes": 73728,
+    "machine": 332,
+    "entry_rva": 34460,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 35103,
+        "file_offset": 4096,
+        "file_size": 36864
+      },
+      {
+        "name": ".rdata",
+        "rva": 40960,
+        "virtual_size": 14374,
+        "file_offset": 40960,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 57344,
+        "virtual_size": 1692,
+        "file_offset": 57344,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 61440,
+        "virtual_size": 1664,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 65536,
+        "virtual_size": 4150,
+        "file_offset": 65536,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 49204,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 61440,
+        "size": 1664
+      },
+      {
+        "index": 5,
+        "rva": 65536,
+        "size": 3112
+      },
+      {
+        "index": 10,
+        "rva": 43912,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 40960,
+        "size": 952
+      }
+    ]
+  },
+  {
+    "path": "Filters/RaceDriverP3D.zmf",
+    "sha256": "04228a4254159ef2b7a47aa3a7e0f4eb39cdef6a1ac4fbe04279bfaeaa6eafc3",
+    "bytes": 98304,
+    "machine": 332,
+    "entry_rva": 54946,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 56957,
+        "file_offset": 4096,
+        "file_size": 57344
+      },
+      {
+        "name": ".rdata",
+        "rva": 61440,
+        "virtual_size": 18694,
+        "file_offset": 61440,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 81920,
+        "virtual_size": 3044,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 86016,
+        "virtual_size": 1460,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 90112,
+        "virtual_size": 5140,
+        "file_offset": 90112,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 72684,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 86016,
+        "size": 1460
+      },
+      {
+        "index": 5,
+        "rva": 90112,
+        "size": 4028
+      },
+      {
+        "index": 10,
+        "rva": 65832,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 61440,
+        "size": 1016
+      }
+    ]
+  },
+  {
+    "path": "Filters/RichardBurnsRally.zmf",
+    "sha256": "dd3150c032ee6cf049f830ed398d03181f8a22e3ad72a153c4714870bd598635",
+    "bytes": 196608,
+    "machine": 332,
+    "entry_rva": 77857,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 81954,
+        "file_offset": 4096,
+        "file_size": 86016
+      },
+      {
+        "name": ".rdata",
+        "rva": 90112,
+        "virtual_size": 21776,
+        "file_offset": 90112,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 114688,
+        "virtual_size": 3448,
+        "file_offset": 114688,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 118784,
+        "virtual_size": 68380,
+        "file_offset": 118784,
+        "file_size": 69632
+      },
+      {
+        "name": ".reloc",
+        "rva": 188416,
+        "virtual_size": 7244,
+        "file_offset": 188416,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 104284,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 118784,
+        "size": 68380
+      },
+      {
+        "index": 5,
+        "rva": 188416,
+        "size": 5704
+      },
+      {
+        "index": 10,
+        "rva": 95520,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 90112,
+        "size": 1112
+      }
+    ]
+  },
+  {
+    "path": "Filters/TestDriveUnlimited1.zmf",
+    "sha256": "9a8c235803d9f333c57ef2c782a06056118cbc29db32ac27c844552575baf500",
+    "bytes": 200704,
+    "machine": 332,
+    "entry_rva": 141918,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 148013,
+        "file_offset": 4096,
+        "file_size": 151552
+      },
+      {
+        "name": ".rdata",
+        "rva": 155648,
+        "virtual_size": 25314,
+        "file_offset": 155648,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 184320,
+        "virtual_size": 70412,
+        "file_offset": 184320,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 258048,
+        "virtual_size": 1460,
+        "file_offset": 188416,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 262144,
+        "virtual_size": 8168,
+        "file_offset": 192512,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 172460,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 258048,
+        "size": 1460
+      },
+      {
+        "index": 5,
+        "rva": 262144,
+        "size": 6388
+      },
+      {
+        "index": 12,
+        "rva": 155648,
+        "size": 1124
+      }
+    ]
+  },
+  {
+    "path": "Filters/TestDriveUnlimited2.zmf",
+    "sha256": "fd72b454139eb7a11f3439acf0e1adc5b4600946db574c2b467b17c78138a2ed",
+    "bytes": 204800,
+    "machine": 332,
+    "entry_rva": 138277,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 144397,
+        "file_offset": 4096,
+        "file_size": 147456
+      },
+      {
+        "name": ".rdata",
+        "rva": 151552,
+        "virtual_size": 26500,
+        "file_offset": 151552,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 180224,
+        "virtual_size": 74064,
+        "file_offset": 180224,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 258048,
+        "virtual_size": 1460,
+        "file_offset": 188416,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 262144,
+        "virtual_size": 8584,
+        "file_offset": 192512,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 169220,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 258048,
+        "size": 1460
+      },
+      {
+        "index": 5,
+        "rva": 262144,
+        "size": 6824
+      },
+      {
+        "index": 12,
+        "rva": 151552,
+        "size": 1172
+      }
+    ]
+  },
+  {
+    "path": "Filters/WaveFrontOBJ.zmf",
+    "sha256": "dc8c812a7541bb59311aac02a7650ea1379d1dd673feff4b02ce1b2304d35828",
+    "bytes": 86016,
+    "machine": 332,
+    "entry_rva": 42720,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 44020,
+        "file_offset": 4096,
+        "file_size": 45056
+      },
+      {
+        "name": ".rdata",
+        "rva": 49152,
+        "virtual_size": 16472,
+        "file_offset": 49152,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 69632,
+        "virtual_size": 2088,
+        "file_offset": 69632,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 73728,
+        "virtual_size": 1468,
+        "file_offset": 73728,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 77824,
+        "virtual_size": 4970,
+        "file_offset": 77824,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 58776,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 73728,
+        "size": 1468
+      },
+      {
+        "index": 5,
+        "rva": 77824,
+        "size": 3568
+      },
+      {
+        "index": 10,
+        "rva": 52720,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 49152,
+        "size": 1004
+      }
+    ]
+  },
+  {
+    "path": "Filters/XPandRally.zmf",
+    "sha256": "ababd68401e309644bc4fcf32b2b85adb82d2461f7e96a80715fbd6736925d1e",
+    "bytes": 86016,
+    "machine": 332,
+    "entry_rva": 45689,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 47426,
+        "file_offset": 4096,
+        "file_size": 49152
+      },
+      {
+        "name": ".rdata",
+        "rva": 53248,
+        "virtual_size": 16330,
+        "file_offset": 53248,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 69632,
+        "virtual_size": 1948,
+        "file_offset": 69632,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 73728,
+        "virtual_size": 1752,
+        "file_offset": 73728,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 77824,
+        "virtual_size": 5258,
+        "file_offset": 77824,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 62588,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 73728,
+        "size": 1752
+      },
+      {
+        "index": 5,
+        "rva": 77824,
+        "size": 3976
+      },
+      {
+        "index": 10,
+        "rva": 56600,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 53248,
+        "size": 1036
+      }
+    ]
+  },
+  {
+    "path": "Filters/rFactorGMT.zmf",
+    "sha256": "44f0fe7b0220c3dd87a7e35946dfcdea2b7db4bd49c437f2d1fac493d248332b",
+    "bytes": 139264,
+    "machine": 332,
+    "entry_rva": 65809,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 67757,
+        "file_offset": 4096,
+        "file_size": 69632
+      },
+      {
+        "name": ".rdata",
+        "rva": 73728,
+        "virtual_size": 26054,
+        "file_offset": 73728,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 102400,
+        "virtual_size": 23796,
+        "file_offset": 102400,
+        "file_size": 24576
+      },
+      {
+        "name": ".rsrc",
+        "rva": 126976,
+        "virtual_size": 1460,
+        "file_offset": 126976,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 131072,
+        "virtual_size": 5790,
+        "file_offset": 131072,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 91268,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 126976,
+        "size": 1460
+      },
+      {
+        "index": 5,
+        "rva": 131072,
+        "size": 4604
+      },
+      {
+        "index": 10,
+        "rva": 84592,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 73728,
+        "size": 1116
+      }
+    ]
+  },
+  {
+    "path": "Plugins/CreateTools.zmp",
+    "sha256": "1ff3f163b2067ecde3ef52efe9a75c27c9b75ff58333fff4b0f81d6c67e61d2b",
+    "bytes": 122880,
+    "machine": 332,
+    "entry_rva": 60065,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 64490,
+        "file_offset": 4096,
+        "file_size": 65536
+      },
+      {
+        "name": ".rdata",
+        "rva": 69632,
+        "virtual_size": 29748,
+        "file_offset": 69632,
+        "file_size": 32768
+      },
+      {
+        "name": ".data",
+        "rva": 102400,
+        "virtual_size": 2880,
+        "file_offset": 102400,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 106496,
+        "virtual_size": 3840,
+        "file_offset": 106496,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 110592,
+        "virtual_size": 9466,
+        "file_offset": 110592,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 90324,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 106496,
+        "size": 3840
+      },
+      {
+        "index": 5,
+        "rva": 110592,
+        "size": 8236
+      },
+      {
+        "index": 10,
+        "rva": 78424,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 69632,
+        "size": 1172
+      }
+    ]
+  },
+  {
+    "path": "Plugins/DisplayTools.zmp",
+    "sha256": "cd3dd868eadfe9feef4aa3bd34b811138d65651f92d829edb315588e8621efa3",
+    "bytes": 98304,
+    "machine": 332,
+    "entry_rva": 43758,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 46726,
+        "file_offset": 4096,
+        "file_size": 49152
+      },
+      {
+        "name": ".rdata",
+        "rva": 53248,
+        "virtual_size": 27696,
+        "file_offset": 53248,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 81920,
+        "virtual_size": 2944,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 86016,
+        "virtual_size": 2280,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 90112,
+        "virtual_size": 7308,
+        "file_offset": 90112,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 70228,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 86016,
+        "size": 2280
+      },
+      {
+        "index": 5,
+        "rva": 90112,
+        "size": 6132
+      },
+      {
+        "index": 10,
+        "rva": 59832,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 53248,
+        "size": 1252
+      }
+    ]
+  },
+  {
+    "path": "Plugins/EditingLevels.zmp",
+    "sha256": "72cb71f498f30b800ef6c7bfe06783c1aaf26500c13c0590eba466a481debb80",
+    "bytes": 118784,
+    "machine": 332,
+    "entry_rva": 53949,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 59018,
+        "file_offset": 4096,
+        "file_size": 61440
+      },
+      {
+        "name": ".rdata",
+        "rva": 65536,
+        "virtual_size": 28770,
+        "file_offset": 65536,
+        "file_size": 32768
+      },
+      {
+        "name": ".data",
+        "rva": 98304,
+        "virtual_size": 4092,
+        "file_offset": 98304,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 102400,
+        "virtual_size": 2260,
+        "file_offset": 102400,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 106496,
+        "virtual_size": 9356,
+        "file_offset": 106496,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 85372,
+        "size": 180
+      },
+      {
+        "index": 2,
+        "rva": 102400,
+        "size": 2260
+      },
+      {
+        "index": 5,
+        "rva": 106496,
+        "size": 8092
+      },
+      {
+        "index": 10,
+        "rva": 73280,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 65536,
+        "size": 1288
+      }
+    ]
+  },
+  {
+    "path": "Plugins/FFD.zmp",
+    "sha256": "fbb1b83c24f0d22d64df2a0ac029ee0896ffc63273e78c4e50c6d6227ccb30a6",
+    "bytes": 106496,
+    "machine": 332,
+    "entry_rva": 51873,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 54720,
+        "file_offset": 4096,
+        "file_size": 57344
+      },
+      {
+        "name": ".rdata",
+        "rva": 61440,
+        "virtual_size": 25592,
+        "file_offset": 61440,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 90112,
+        "virtual_size": 3024,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 94208,
+        "virtual_size": 1496,
+        "file_offset": 94208,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 98304,
+        "virtual_size": 6736,
+        "file_offset": 98304,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 76788,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 94208,
+        "size": 1496
+      },
+      {
+        "index": 5,
+        "rva": 98304,
+        "size": 5600
+      },
+      {
+        "index": 10,
+        "rva": 65648,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 61440,
+        "size": 1140
+      }
+    ]
+  },
+  {
+    "path": "Plugins/Lights.zmp",
+    "sha256": "952aa9f043dd33d145edb32d475128edba7433e9fe0ef1676a6e3fa763726ec6",
+    "bytes": 139264,
+    "machine": 332,
+    "entry_rva": 65601,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 72102,
+        "file_offset": 4096,
+        "file_size": 73728
+      },
+      {
+        "name": ".rdata",
+        "rva": 77824,
+        "virtual_size": 36948,
+        "file_offset": 77824,
+        "file_size": 40960
+      },
+      {
+        "name": ".data",
+        "rva": 118784,
+        "virtual_size": 3816,
+        "file_offset": 118784,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 122880,
+        "virtual_size": 2676,
+        "file_offset": 122880,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 126976,
+        "virtual_size": 10718,
+        "file_offset": 126976,
+        "file_size": 12288
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 102196,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 122880,
+        "size": 2676
+      },
+      {
+        "index": 5,
+        "rva": 126976,
+        "size": 9376
+      },
+      {
+        "index": 10,
+        "rva": 86448,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 77824,
+        "size": 1412
+      }
+    ]
+  },
+  {
+    "path": "Plugins/ModifyTools.zmp",
+    "sha256": "c76ce945cda187d0bd1b2b86a66c0a7024346a51e4b92e6d02b2dfa4d5dd375e",
+    "bytes": 462848,
+    "machine": 332,
+    "entry_rva": 266236,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 297530,
+        "file_offset": 4096,
+        "file_size": 299008
+      },
+      {
+        "name": ".rdata",
+        "rva": 303104,
+        "virtual_size": 97466,
+        "file_offset": 303104,
+        "file_size": 98304
+      },
+      {
+        "name": ".data",
+        "rva": 401408,
+        "virtual_size": 6896,
+        "file_offset": 401408,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 409600,
+        "virtual_size": 10976,
+        "file_offset": 409600,
+        "file_size": 12288
+      },
+      {
+        "name": ".reloc",
+        "rva": 421888,
+        "virtual_size": 37048,
+        "file_offset": 421888,
+        "file_size": 40960
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 382172,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 409600,
+        "size": 10976
+      },
+      {
+        "index": 5,
+        "rva": 421888,
+        "size": 35048
+      },
+      {
+        "index": 10,
+        "rva": 338192,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 303104,
+        "size": 1924
+      }
+    ]
+  },
+  {
+    "path": "Plugins/SelectTools.zmp",
+    "sha256": "6b16e34b76176d02a1512c7c305dea85896f195273f48c36e291f8a555f72953",
+    "bytes": 172032,
+    "machine": 332,
+    "entry_rva": 86969,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 93194,
+        "file_offset": 4096,
+        "file_size": 94208
+      },
+      {
+        "name": ".rdata",
+        "rva": 98304,
+        "virtual_size": 43344,
+        "file_offset": 98304,
+        "file_size": 45056
+      },
+      {
+        "name": ".data",
+        "rva": 143360,
+        "virtual_size": 4484,
+        "file_offset": 143360,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 151552,
+        "virtual_size": 7664,
+        "file_offset": 147456,
+        "file_size": 8192
+      },
+      {
+        "name": ".reloc",
+        "rva": 159744,
+        "virtual_size": 13066,
+        "file_offset": 155648,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 128020,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 151552,
+        "size": 7664
+      },
+      {
+        "index": 5,
+        "rva": 159744,
+        "size": 11680
+      },
+      {
+        "index": 10,
+        "rva": 110104,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 98304,
+        "size": 1476
+      }
+    ]
+  },
+  {
+    "path": "Plugins/Skeleton.zmp",
+    "sha256": "41e59b7fd612c596ca1557c45e16fa8e747ddc19e52c83ab1c1d56671c48a51e",
+    "bytes": 159744,
+    "machine": 332,
+    "entry_rva": 75528,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 84143,
+        "file_offset": 4096,
+        "file_size": 86016
+      },
+      {
+        "name": ".rdata",
+        "rva": 90112,
+        "virtual_size": 43492,
+        "file_offset": 90112,
+        "file_size": 45056
+      },
+      {
+        "name": ".data",
+        "rva": 135168,
+        "virtual_size": 4360,
+        "file_offset": 135168,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 143360,
+        "virtual_size": 2288,
+        "file_offset": 139264,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 147456,
+        "virtual_size": 12410,
+        "file_offset": 143360,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 119244,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 143360,
+        "size": 2288
+      },
+      {
+        "index": 5,
+        "rva": 147456,
+        "size": 10948
+      },
+      {
+        "index": 10,
+        "rva": 99544,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 90112,
+        "size": 1544
+      }
+    ]
+  },
+  {
+    "path": "Plugins/Splines.zmp",
+    "sha256": "d8557bcdbbde202558f8efb1ff645730abb99a0a7e1a3390eed0a2b1a91c6ec1",
+    "bytes": 167936,
+    "machine": 332,
+    "entry_rva": 82289,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 90784,
+        "file_offset": 4096,
+        "file_size": 94208
+      },
+      {
+        "name": ".rdata",
+        "rva": 98304,
+        "virtual_size": 42154,
+        "file_offset": 98304,
+        "file_size": 45056
+      },
+      {
+        "name": ".data",
+        "rva": 143360,
+        "virtual_size": 4712,
+        "file_offset": 143360,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 151552,
+        "virtual_size": 2260,
+        "file_offset": 147456,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 155648,
+        "virtual_size": 12958,
+        "file_offset": 151552,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 128132,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 151552,
+        "size": 2260
+      },
+      {
+        "index": 5,
+        "rva": 155648,
+        "size": 11296
+      },
+      {
+        "index": 10,
+        "rva": 108280,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 98304,
+        "size": 1372
+      }
+    ]
+  },
+  {
+    "path": "Plugins/UVMapping.zmp",
+    "sha256": "5c8c96648beff49fd637b6028dc4457221de9fd8036b8b73e543e8ba8f6c9623",
+    "bytes": 180224,
+    "machine": 332,
+    "entry_rva": 93784,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 102074,
+        "file_offset": 4096,
+        "file_size": 102400
+      },
+      {
+        "name": ".rdata",
+        "rva": 106496,
+        "virtual_size": 47396,
+        "file_offset": 106496,
+        "file_size": 49152
+      },
+      {
+        "name": ".data",
+        "rva": 155648,
+        "virtual_size": 5408,
+        "file_offset": 155648,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 163840,
+        "virtual_size": 3416,
+        "file_offset": 159744,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 167936,
+        "virtual_size": 13110,
+        "file_offset": 163840,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 137364,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 163840,
+        "size": 3416
+      },
+      {
+        "index": 5,
+        "rva": 167936,
+        "size": 11404
+      },
+      {
+        "index": 10,
+        "rva": 117328,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 106496,
+        "size": 1844
+      }
+    ]
+  },
+  {
+    "path": "Services/Binding.zms",
+    "sha256": "c620beda7ce8192e4358e32c78c30715fec1750c87e534fe01ab2cad29d25874",
+    "bytes": 90112,
+    "machine": 332,
+    "entry_rva": 50492,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 52498,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 14626,
+        "file_offset": 57344,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 73728,
+        "virtual_size": 2268,
+        "file_offset": 73728,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 77824,
+        "virtual_size": 1124,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 81920,
+        "virtual_size": 4998,
+        "file_offset": 81920,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 68420,
+        "size": 120
+      },
+      {
+        "index": 2,
+        "rva": 77824,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 81920,
+        "size": 3816
+      },
+      {
+        "index": 10,
+        "rva": 60320,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 376
+      }
+    ]
+  },
+  {
+    "path": "Services/CommandsBar.zms",
+    "sha256": "3f8ca539241fcf37a703b1efb87b4d208e747b550ac7d6adc1eda8ef94200d9a",
+    "bytes": 102400,
+    "machine": 332,
+    "entry_rva": 52916,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 55899,
+        "file_offset": 4096,
+        "file_size": 57344
+      },
+      {
+        "name": ".rdata",
+        "rva": 61440,
+        "virtual_size": 21716,
+        "file_offset": 61440,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 86016,
+        "virtual_size": 3584,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 90112,
+        "virtual_size": 1124,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 94208,
+        "virtual_size": 6504,
+        "file_offset": 94208,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 76284,
+        "size": 200
+      },
+      {
+        "index": 2,
+        "rva": 90112,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 94208,
+        "size": 5184
+      },
+      {
+        "index": 10,
+        "rva": 66464,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 61440,
+        "size": 1188
+      }
+    ]
+  },
+  {
+    "path": "Services/ConfigurationService.zms",
+    "sha256": "cf2d16e5dff778f5f587abe4b89952c324c940d8515af5a4c1f7a3929d3381e2",
+    "bytes": 98304,
+    "machine": 332,
+    "entry_rva": 48726,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 52916,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 23260,
+        "file_offset": 57344,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 81920,
+        "virtual_size": 4324,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 90112,
+        "virtual_size": 3040,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 94208,
+        "virtual_size": 6880,
+        "file_offset": 90112,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 71828,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 90112,
+        "size": 3040
+      },
+      {
+        "index": 5,
+        "rva": 94208,
+        "size": 5776
+      },
+      {
+        "index": 10,
+        "rva": 62512,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 1112
+      }
+    ]
+  },
+  {
+    "path": "Services/DialogSizer.zms",
+    "sha256": "fc94ee12d695610195e11300891d0bfbf646d8f31b93bc6839269c78053da0dc",
+    "bytes": 53248,
+    "machine": 332,
+    "entry_rva": 23544,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 23264,
+        "file_offset": 4096,
+        "file_size": 24576
+      },
+      {
+        "name": ".rdata",
+        "rva": 28672,
+        "virtual_size": 8824,
+        "file_offset": 28672,
+        "file_size": 12288
+      },
+      {
+        "name": ".data",
+        "rva": 40960,
+        "virtual_size": 1744,
+        "file_offset": 40960,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 45056,
+        "virtual_size": 1124,
+        "file_offset": 45056,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 49152,
+        "virtual_size": 3266,
+        "file_offset": 49152,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 34292,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 45056,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 49152,
+        "size": 2208
+      },
+      {
+        "index": 10,
+        "rva": 30280,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 28672,
+        "size": 484
+      }
+    ]
+  },
+  {
+    "path": "Services/ErrorMessaging.zms",
+    "sha256": "e49d979d530df6cee0bcd9fb7db79a61b9ee919af6805b723e1a4567427fdace",
+    "bytes": 69632,
+    "machine": 332,
+    "entry_rva": 27558,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 27893,
+        "file_offset": 4096,
+        "file_size": 28672
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "virtual_size": 12996,
+        "file_offset": 32768,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 49152,
+        "virtual_size": 2040,
+        "file_offset": 49152,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 53248,
+        "virtual_size": 4140,
+        "file_offset": 53248,
+        "file_size": 8192
+      },
+      {
+        "name": ".reloc",
+        "rva": 61440,
+        "virtual_size": 4532,
+        "file_offset": 61440,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 41756,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 53248,
+        "size": 4140
+      },
+      {
+        "index": 5,
+        "rva": 61440,
+        "size": 3280
+      },
+      {
+        "index": 10,
+        "rva": 36656,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 32768,
+        "size": 976
+      }
+    ]
+  },
+  {
+    "path": "Services/HotkeysService.zms",
+    "sha256": "e44045994cd34d69108fcdbac18b37a0583ecf13892a92648b080828bf42281e",
+    "bytes": 77824,
+    "machine": 332,
+    "entry_rva": 32896,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 33560,
+        "file_offset": 4096,
+        "file_size": 36864
+      },
+      {
+        "name": ".rdata",
+        "rva": 40960,
+        "virtual_size": 18308,
+        "file_offset": 40960,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 61440,
+        "virtual_size": 2884,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 65536,
+        "virtual_size": 1524,
+        "file_offset": 65536,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 69632,
+        "virtual_size": 4822,
+        "file_offset": 69632,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 51988,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 65536,
+        "size": 1524
+      },
+      {
+        "index": 5,
+        "rva": 69632,
+        "size": 3768
+      },
+      {
+        "index": 10,
+        "rva": 44896,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 40960,
+        "size": 912
+      }
+    ]
+  },
+  {
+    "path": "Services/LocalizationService.zms",
+    "sha256": "2013348a42dc970586ced8fb55c2f5bd3adf60dd483df5948428d7414848d7b5",
+    "bytes": 57344,
+    "machine": 332,
+    "entry_rva": 25856,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 25830,
+        "file_offset": 4096,
+        "file_size": 28672
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "virtual_size": 9614,
+        "file_offset": 32768,
+        "file_size": 12288
+      },
+      {
+        "name": ".data",
+        "rva": 45056,
+        "virtual_size": 1892,
+        "file_offset": 45056,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 49152,
+        "virtual_size": 1124,
+        "file_offset": 49152,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 53248,
+        "virtual_size": 3322,
+        "file_offset": 53248,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 39196,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 49152,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 53248,
+        "size": 2304
+      },
+      {
+        "index": 10,
+        "rva": 34688,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 32768,
+        "size": 420
+      }
+    ]
+  },
+  {
+    "path": "Services/MaterialsService.zms",
+    "sha256": "a66fcc46fad11624dd6b83d839385bdfea8bb997c0b2d0dd418b24b6caed3373",
+    "bytes": 221184,
+    "machine": 332,
+    "entry_rva": 109886,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 120571,
+        "file_offset": 4096,
+        "file_size": 122880
+      },
+      {
+        "name": ".rdata",
+        "rva": 126976,
+        "virtual_size": 54142,
+        "file_offset": 126976,
+        "file_size": 57344
+      },
+      {
+        "name": ".data",
+        "rva": 184320,
+        "virtual_size": 5840,
+        "file_offset": 184320,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 192512,
+        "virtual_size": 14176,
+        "file_offset": 188416,
+        "file_size": 16384
+      },
+      {
+        "name": ".reloc",
+        "rva": 208896,
+        "virtual_size": 15382,
+        "file_offset": 204800,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 164652,
+        "size": 180
+      },
+      {
+        "index": 2,
+        "rva": 192512,
+        "size": 14176
+      },
+      {
+        "index": 5,
+        "rva": 208896,
+        "size": 13704
+      },
+      {
+        "index": 10,
+        "rva": 142688,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 126976,
+        "size": 1856
+      }
+    ]
+  },
+  {
+    "path": "Services/MenuService.zms",
+    "sha256": "fe06f76b629b98dd9a3b7bfd647fa046973bd71a403cd26f70c1330881e600de",
+    "bytes": 90112,
+    "machine": 332,
+    "entry_rva": 49446,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 52112,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 16196,
+        "file_offset": 57344,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 73728,
+        "virtual_size": 5540,
+        "file_offset": 73728,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 81920,
+        "virtual_size": 1124,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 86016,
+        "virtual_size": 5824,
+        "file_offset": 81920,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 68276,
+        "size": 180
+      },
+      {
+        "index": 2,
+        "rva": 81920,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 86016,
+        "size": 4488
+      },
+      {
+        "index": 10,
+        "rva": 60424,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 996
+      }
+    ]
+  },
+  {
+    "path": "Services/MultyDialogService.zms",
+    "sha256": "2fbbb44ee461ae83f8020702fd99a79c10e47a95f146f0b8d8ed7e056380b989",
+    "bytes": 77824,
+    "machine": 332,
+    "entry_rva": 38577,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 39712,
+        "file_offset": 4096,
+        "file_size": 40960
+      },
+      {
+        "name": ".rdata",
+        "rva": 45056,
+        "virtual_size": 13490,
+        "file_offset": 45056,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 61440,
+        "virtual_size": 1916,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 65536,
+        "virtual_size": 1124,
+        "file_offset": 65536,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 69632,
+        "virtual_size": 5014,
+        "file_offset": 69632,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 54452,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 65536,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 69632,
+        "size": 3812
+      },
+      {
+        "index": 10,
+        "rva": 48800,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 45056,
+        "size": 912
+      }
+    ]
+  },
+  {
+    "path": "Services/NodesService.zms",
+    "sha256": "770db80056b277b72f1e06bc6e5e583cea5b65174128e5790df84284339c1270",
+    "bytes": 102400,
+    "machine": 332,
+    "entry_rva": 49786,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 52806,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 25196,
+        "file_offset": 57344,
+        "file_size": 28672
+      },
+      {
+        "name": ".data",
+        "rva": 86016,
+        "virtual_size": 2980,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 90112,
+        "virtual_size": 1392,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 94208,
+        "virtual_size": 6662,
+        "file_offset": 94208,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 73796,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 90112,
+        "size": 1392
+      },
+      {
+        "index": 5,
+        "rva": 94208,
+        "size": 5532
+      },
+      {
+        "index": 10,
+        "rva": 62024,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 996
+      }
+    ]
+  },
+  {
+    "path": "Services/ProfilingService.zms",
+    "sha256": "92719db67e47ec2b2458535a6b67ea0de87726ff1a6dfff21738da8349f7ccfd",
+    "bytes": 73728,
+    "machine": 332,
+    "entry_rva": 31372,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 32023,
+        "file_offset": 4096,
+        "file_size": 32768
+      },
+      {
+        "name": ".rdata",
+        "rva": 36864,
+        "virtual_size": 17722,
+        "file_offset": 36864,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 57344,
+        "virtual_size": 2404,
+        "file_offset": 57344,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 61440,
+        "virtual_size": 2316,
+        "file_offset": 61440,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 65536,
+        "virtual_size": 4688,
+        "file_offset": 65536,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 47764,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 61440,
+        "size": 2316
+      },
+      {
+        "index": 5,
+        "rva": 65536,
+        "size": 3696
+      },
+      {
+        "index": 10,
+        "rva": 40784,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 36864,
+        "size": 924
+      }
+    ]
+  },
+  {
+    "path": "Services/PropertiesService.zms",
+    "sha256": "204778d443d1d707d51049f15bcdb71ab314509c6b4531c62244200ca9dc0f73",
+    "bytes": 102400,
+    "machine": 332,
+    "entry_rva": 53181,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 55893,
+        "file_offset": 4096,
+        "file_size": 57344
+      },
+      {
+        "name": ".rdata",
+        "rva": 61440,
+        "virtual_size": 23598,
+        "file_offset": 61440,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 86016,
+        "virtual_size": 3732,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 90112,
+        "virtual_size": 1500,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 94208,
+        "virtual_size": 6366,
+        "file_offset": 94208,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 75748,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 90112,
+        "size": 1500
+      },
+      {
+        "index": 5,
+        "rva": 94208,
+        "size": 5216
+      },
+      {
+        "index": 10,
+        "rva": 66136,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 61440,
+        "size": 1104
+      }
+    ]
+  },
+  {
+    "path": "Services/RenderManager.zms",
+    "sha256": "68de5602ed767038134cf6578ae6ae39519696f2bd261c311973c47007cd056d",
+    "bytes": 94208,
+    "machine": 332,
+    "entry_rva": 51009,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 53085,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 19968,
+        "file_offset": 57344,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 77824,
+        "virtual_size": 2640,
+        "file_offset": 77824,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 81920,
+        "virtual_size": 1328,
+        "file_offset": 81920,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 86016,
+        "virtual_size": 5886,
+        "file_offset": 86016,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 70516,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 81920,
+        "size": 1328
+      },
+      {
+        "index": 5,
+        "rva": 86016,
+        "size": 4672
+      },
+      {
+        "index": 10,
+        "rva": 61992,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 1028
+      }
+    ]
+  },
+  {
+    "path": "Services/SnappingService.zms",
+    "sha256": "50bed0172bcdf56c61f0659f6a146b355217d564a6eb34d5d4e315c8a3887c63",
+    "bytes": 69632,
+    "machine": 332,
+    "entry_rva": 30701,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 31684,
+        "file_offset": 4096,
+        "file_size": 32768
+      },
+      {
+        "name": ".rdata",
+        "rva": 36864,
+        "virtual_size": 16212,
+        "file_offset": 36864,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 53248,
+        "virtual_size": 2524,
+        "file_offset": 53248,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 57344,
+        "virtual_size": 1684,
+        "file_offset": 57344,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 61440,
+        "virtual_size": 4968,
+        "file_offset": 61440,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 47084,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 57344,
+        "size": 1684
+      },
+      {
+        "index": 5,
+        "rva": 61440,
+        "size": 3936
+      },
+      {
+        "index": 10,
+        "rva": 40112,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 36864,
+        "size": 628
+      }
+    ]
+  },
+  {
+    "path": "Services/TexturesService.zms",
+    "sha256": "04dd92e6add3e6872a9529730d12e6d48d087c75f759027a5f413576545c52e0",
+    "bytes": 221184,
+    "machine": 332,
+    "entry_rva": 115313,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 126523,
+        "file_offset": 4096,
+        "file_size": 126976
+      },
+      {
+        "name": ".rdata",
+        "rva": 131072,
+        "virtual_size": 53462,
+        "file_offset": 131072,
+        "file_size": 57344
+      },
+      {
+        "name": ".data",
+        "rva": 188416,
+        "virtual_size": 71096,
+        "file_offset": 188416,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 262144,
+        "virtual_size": 9708,
+        "file_offset": 192512,
+        "file_size": 12288
+      },
+      {
+        "name": ".reloc",
+        "rva": 274432,
+        "virtual_size": 15480,
+        "file_offset": 204800,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 169868,
+        "size": 220
+      },
+      {
+        "index": 2,
+        "rva": 262144,
+        "size": 9708
+      },
+      {
+        "index": 5,
+        "rva": 274432,
+        "size": 13492
+      },
+      {
+        "index": 10,
+        "rva": 146448,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 131072,
+        "size": 1800
+      }
+    ]
+  },
+  {
+    "path": "Services/TimerService.zms",
+    "sha256": "29c41740f1d06c90e9b10862e941509cb998fbf433ebc2625cc4c698986cb5ed",
+    "bytes": 27136,
+    "machine": 332,
+    "entry_rva": 15777,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 14354,
+        "file_offset": 1024,
+        "file_size": 14848
+      },
+      {
+        "name": ".rdata",
+        "rva": 20480,
+        "virtual_size": 5896,
+        "file_offset": 15872,
+        "file_size": 6144
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "virtual_size": 1412,
+        "file_offset": 22016,
+        "file_size": 1024
+      },
+      {
+        "name": ".rsrc",
+        "rva": 32768,
+        "virtual_size": 1124,
+        "file_offset": 23040,
+        "file_size": 1536
+      },
+      {
+        "name": ".reloc",
+        "rva": 36864,
+        "virtual_size": 2286,
+        "file_offset": 24576,
+        "file_size": 2560
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 24156,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 32768,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 36864,
+        "size": 1416
+      },
+      {
+        "index": 10,
+        "rva": 21432,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 20480,
+        "size": 288
+      }
+    ]
+  },
+  {
+    "path": "Services/ToolBar.zms",
+    "sha256": "8998b6f807f20b588ba58b9554cf9e7747f0b0cb81548b78819e51783ce1f010",
+    "bytes": 106496,
+    "machine": 332,
+    "entry_rva": 57128,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 59403,
+        "file_offset": 4096,
+        "file_size": 61440
+      },
+      {
+        "name": ".rdata",
+        "rva": 65536,
+        "virtual_size": 21084,
+        "file_offset": 65536,
+        "file_size": 24576
+      },
+      {
+        "name": ".data",
+        "rva": 90112,
+        "virtual_size": 4724,
+        "file_offset": 90112,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 98304,
+        "virtual_size": 1124,
+        "file_offset": 94208,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 102400,
+        "virtual_size": 7614,
+        "file_offset": 98304,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 81436,
+        "size": 180
+      },
+      {
+        "index": 2,
+        "rva": 98304,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 102400,
+        "size": 6312
+      },
+      {
+        "index": 10,
+        "rva": 72496,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 65536,
+        "size": 1380
+      }
+    ]
+  },
+  {
+    "path": "Services/UndoService.zms",
+    "sha256": "b9aa837c05dfece42e5d7cb5406485b799767439369a82e6b0790ae254c3bdf4",
+    "bytes": 200704,
+    "machine": 332,
+    "entry_rva": 111430,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 122992,
+        "file_offset": 4096,
+        "file_size": 126976
+      },
+      {
+        "name": ".rdata",
+        "rva": 131072,
+        "virtual_size": 42364,
+        "file_offset": 131072,
+        "file_size": 45056
+      },
+      {
+        "name": ".data",
+        "rva": 176128,
+        "virtual_size": 4540,
+        "file_offset": 176128,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 184320,
+        "virtual_size": 3028,
+        "file_offset": 180224,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 188416,
+        "virtual_size": 13014,
+        "file_offset": 184320,
+        "file_size": 16384
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 164908,
+        "size": 140
+      },
+      {
+        "index": 2,
+        "rva": 184320,
+        "size": 3028
+      },
+      {
+        "index": 5,
+        "rva": 188416,
+        "size": 11580
+      },
+      {
+        "index": 10,
+        "rva": 142872,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 131072,
+        "size": 820
+      }
+    ]
+  },
+  {
+    "path": "Services/Viewports.zms",
+    "sha256": "51d83233ee7b1dbd5962bd82cdeee4f81bf0213d505dbcf467b050e01da28b02",
+    "bytes": 401408,
+    "machine": 332,
+    "entry_rva": 222798,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 252161,
+        "file_offset": 4096,
+        "file_size": 253952
+      },
+      {
+        "name": ".rdata",
+        "rva": 258048,
+        "virtual_size": 93636,
+        "file_offset": 258048,
+        "file_size": 94208
+      },
+      {
+        "name": ".data",
+        "rva": 352256,
+        "virtual_size": 10216,
+        "file_offset": 352256,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 364544,
+        "virtual_size": 6944,
+        "file_offset": 360448,
+        "file_size": 8192
+      },
+      {
+        "name": ".reloc",
+        "rva": 372736,
+        "virtual_size": 30468,
+        "file_offset": 368640,
+        "file_size": 32768
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 327948,
+        "size": 180
+      },
+      {
+        "index": 2,
+        "rva": 364544,
+        "size": 6944
+      },
+      {
+        "index": 5,
+        "rva": 372736,
+        "size": 28196
+      },
+      {
+        "index": 10,
+        "rva": 281392,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 258048,
+        "size": 2396
+      }
+    ]
+  },
+  {
+    "path": "Services/XML.zms",
+    "sha256": "203464f3380448ada22e6c9d2d4d1556504e8fea1b57110b1fcd7892d7d3d91f",
+    "bytes": 110592,
+    "machine": 332,
+    "entry_rva": 74545,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 73380,
+        "file_offset": 4096,
+        "file_size": 73728
+      },
+      {
+        "name": ".rdata",
+        "rva": 77824,
+        "virtual_size": 12670,
+        "file_offset": 77824,
+        "file_size": 16384
+      },
+      {
+        "name": ".data",
+        "rva": 94208,
+        "virtual_size": 50740,
+        "file_offset": 94208,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 147456,
+        "virtual_size": 1124,
+        "file_offset": 98304,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 151552,
+        "virtual_size": 6326,
+        "file_offset": 102400,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 88036,
+        "size": 120
+      },
+      {
+        "index": 2,
+        "rva": 147456,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 151552,
+        "size": 5292
+      },
+      {
+        "index": 10,
+        "rva": 84936,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 77824,
+        "size": 328
+      }
+    ]
+  },
+  {
+    "path": "Shared/CodeLib.zmx",
+    "sha256": "80b6f9df4e9b9ac2139a4f74d60e81a92065fd5d722ea0bcbed75b714861335b",
+    "bytes": 36864,
+    "machine": 332,
+    "entry_rva": 5741,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 3504,
+        "file_offset": 4096,
+        "file_size": 4096
+      },
+      {
+        "name": ".rdata",
+        "rva": 8192,
+        "virtual_size": 2010,
+        "file_offset": 8192,
+        "file_size": 4096
+      },
+      {
+        "name": ".data",
+        "rva": 12288,
+        "virtual_size": 2092,
+        "file_offset": 12288,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 16384,
+        "virtual_size": 15960,
+        "file_offset": 16384,
+        "file_size": 16384
+      },
+      {
+        "name": ".reloc",
+        "rva": 32768,
+        "virtual_size": 984,
+        "file_offset": 32768,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 8964,
+        "size": 100
+      },
+      {
+        "index": 2,
+        "rva": 16384,
+        "size": 15960
+      },
+      {
+        "index": 5,
+        "rva": 32768,
+        "size": 424
+      },
+      {
+        "index": 10,
+        "rva": 8624,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 8192,
+        "size": 188
+      }
+    ]
+  },
+  {
+    "path": "Shared/Controls.zmc",
+    "sha256": "cd11b3499cc6657fb957bc21e226e8057e05f784e60a4d2744dda3d2e21f01f7",
+    "bytes": 241664,
+    "machine": 332,
+    "entry_rva": 143550,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 154961,
+        "file_offset": 4096,
+        "file_size": 155648
+      },
+      {
+        "name": ".rdata",
+        "rva": 159744,
+        "virtual_size": 46312,
+        "file_offset": 159744,
+        "file_size": 49152
+      },
+      {
+        "name": ".data",
+        "rva": 208896,
+        "virtual_size": 7208,
+        "file_offset": 208896,
+        "file_size": 4096
+      },
+      {
+        "name": ".rsrc",
+        "rva": 217088,
+        "virtual_size": 6312,
+        "file_offset": 212992,
+        "file_size": 8192
+      },
+      {
+        "name": ".reloc",
+        "rva": 225280,
+        "virtual_size": 17830,
+        "file_offset": 221184,
+        "file_size": 20480
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 198428,
+        "size": 200
+      },
+      {
+        "index": 2,
+        "rva": 217088,
+        "size": 6312
+      },
+      {
+        "index": 5,
+        "rva": 225280,
+        "size": 16128
+      },
+      {
+        "index": 10,
+        "rva": 178064,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 159744,
+        "size": 1848
+      }
+    ]
+  },
+  {
+    "path": "Shared/Meshes.zmc",
+    "sha256": "408a0ec384e231371c787bb8b30a624678516f8994d16abc56a715d34bdd4fc9",
+    "bytes": 262144,
+    "machine": 332,
+    "entry_rva": 149750,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 161995,
+        "file_offset": 4096,
+        "file_size": 163840
+      },
+      {
+        "name": ".rdata",
+        "rva": 167936,
+        "virtual_size": 53848,
+        "file_offset": 167936,
+        "file_size": 57344
+      },
+      {
+        "name": ".data",
+        "rva": 225280,
+        "virtual_size": 16404,
+        "file_offset": 225280,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 245760,
+        "virtual_size": 4728,
+        "file_offset": 233472,
+        "file_size": 8192
+      },
+      {
+        "name": ".reloc",
+        "rva": 253952,
+        "virtual_size": 19718,
+        "file_offset": 241664,
+        "file_size": 20480
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 208060,
+        "size": 160
+      },
+      {
+        "index": 2,
+        "rva": 245760,
+        "size": 4728
+      },
+      {
+        "index": 5,
+        "rva": 253952,
+        "size": 17124
+      },
+      {
+        "index": 10,
+        "rva": 182496,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 167936,
+        "size": 1540
+      }
+    ]
+  },
+  {
+    "path": "Shared/Streams.zmc",
+    "sha256": "8726a90e689eead5a61ad6d8ff82421348bbcb4b9adfa2224a7299e1765223f1",
+    "bytes": 94208,
+    "machine": 332,
+    "entry_rva": 50918,
+    "image_base": 268435456,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 50964,
+        "file_offset": 4096,
+        "file_size": 53248
+      },
+      {
+        "name": ".rdata",
+        "rva": 57344,
+        "virtual_size": 16456,
+        "file_offset": 57344,
+        "file_size": 20480
+      },
+      {
+        "name": ".data",
+        "rva": 77824,
+        "virtual_size": 6268,
+        "file_offset": 77824,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 86016,
+        "virtual_size": 1124,
+        "file_offset": 86016,
+        "file_size": 4096
+      },
+      {
+        "name": ".reloc",
+        "rva": 90112,
+        "virtual_size": 4030,
+        "file_offset": 90112,
+        "file_size": 4096
+      }
+    ],
+    "directories": [
+      {
+        "index": 1,
+        "rva": 71332,
+        "size": 120
+      },
+      {
+        "index": 2,
+        "rva": 86016,
+        "size": 1124
+      },
+      {
+        "index": 5,
+        "rva": 90112,
+        "size": 3084
+      },
+      {
+        "index": 10,
+        "rva": 66472,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 57344,
+        "size": 380
+      }
+    ]
+  },
+  {
+    "path": "ZMAutoUpdate.exe",
+    "sha256": "a29ed409f0bb1636829d967360adae703c903f7405db7fc4ff772b62e90b2070",
+    "bytes": 172032,
+    "machine": 332,
+    "entry_rva": 117507,
+    "image_base": 4194304,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 117850,
+        "file_offset": 4096,
+        "file_size": 118784
+      },
+      {
+        "name": ".rdata",
+        "rva": 122880,
+        "virtual_size": 32731,
+        "file_offset": 122880,
+        "file_size": 32768
+      },
+      {
+        "name": ".data",
+        "rva": 155648,
+        "virtual_size": 77732,
+        "file_offset": 155648,
+        "file_size": 8192
+      },
+      {
+        "name": ".rsrc",
+        "rva": 233472,
+        "virtual_size": 7772,
+        "file_offset": 163840,
+        "file_size": 8192
+      }
+    ],
+    "directories": [
+      {
+        "index": 0,
+        "rva": 152096,
+        "size": 3515
+      },
+      {
+        "index": 1,
+        "rva": 146944,
+        "size": 240
+      },
+      {
+        "index": 2,
+        "rva": 233472,
+        "size": 7772
+      },
+      {
+        "index": 10,
+        "rva": 142168,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 122880,
+        "size": 1796
+      }
+    ]
+  },
+  {
+    "path": "ZModeler2.exe",
+    "sha256": "533be700573bbc42a0761af060fb07589551a649bdbed78eb0138c5d1f23c4bc",
+    "bytes": 1208320,
+    "machine": 332,
+    "entry_rva": 701203,
+    "image_base": 4194304,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtual_size": 783499,
+        "file_offset": 4096,
+        "file_size": 786432
+      },
+      {
+        "name": ".rdata",
+        "rva": 790528,
+        "virtual_size": 366120,
+        "file_offset": 790528,
+        "file_size": 368640
+      },
+      {
+        "name": ".data",
+        "rva": 1159168,
+        "virtual_size": 292860,
+        "file_offset": 1159168,
+        "file_size": 20480
+      },
+      {
+        "name": ".rsrc",
+        "rva": 1454080,
+        "virtual_size": 25920,
+        "file_offset": 1179648,
+        "file_size": 28672
+      }
+    ],
+    "directories": [
+      {
+        "index": 0,
+        "rva": 981248,
+        "size": 175400
+      },
+      {
+        "index": 1,
+        "rva": 973572,
+        "size": 280
+      },
+      {
+        "index": 2,
+        "rva": 1454080,
+        "size": 25920
+      },
+      {
+        "index": 10,
+        "rva": 853640,
+        "size": 64
+      },
+      {
+        "index": 12,
+        "rva": 790528,
+        "size": 2728
+      }
+    ]
+  }
+]

@@ -1,0 +1,2212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+  <profile xmlns:zmp="http://www.zmodeler2.com/xsd/zmp" >
+    <zmp:folder name="Services" >
+      <zmp:folder name="Hotkeys" >
+        <zmp:folder name="Key_0000" >
+          <zmp:key name="Title" type="s" value="Viewport: Pick Pan tool" />
+          <zmp:key name="Key" type="u" value="0x4000058" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0001" >
+          <zmp:key name="Title" type="s" value="Viewport: Fit the view" />
+          <zmp:key name="Key" type="u" value="0x400006A" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0002" >
+          <zmp:key name="Title" type="s" value="&amp;Help\About" />
+          <zmp:key name="Key" type="u" value="0x4000070" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0003" >
+          <zmp:key name="Title" type="s" value="&amp;View\Materials Editor" />
+          <zmp:key name="Key" type="u" value="0x4000045" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0004" >
+          <zmp:key name="Title" type="s" value="&amp;Edit\Properties..." />
+          <zmp:key name="Key" type="u" value="0x410000D" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0005" >
+          <zmp:key name="Title" type="s" value="&amp;Edit\Undo" />
+          <zmp:key name="Key" type="u" value="0x408005A" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0006" >
+          <zmp:key name="Title" type="s" value="&amp;Edit\Redo" />
+          <zmp:key name="Key" type="u" value="0x4080058" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0007" >
+          <zmp:key name="Title" type="s" value="Viewport: Zoom-In view at cursor" />
+          <zmp:key name="Key" type="u" value="0x400006D" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0008" >
+          <zmp:key name="Title" type="s" value="Viewport: Zoom-Out view at cursor" />
+          <zmp:key name="Key" type="u" value="0x400006B" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0009" >
+          <zmp:key name="Title" type="s" value="Viewport: Maximize/Restore" />
+          <zmp:key name="Key" type="u" value="0x400005A" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0010" >
+          <zmp:key name="Title" type="s" value="Switch SELECTED MODE On/Off" />
+          <zmp:key name="Key" type="u" value="0x4000020" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0011" >
+          <zmp:key name="Title" type="s" value="Create...\Polygon...\Strip" />
+          <zmp:key name="Key" type="u" value="0x5100053" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0012" >
+          <zmp:key name="Title" type="s" value="Modify...\Delete" />
+          <zmp:key name="Key" type="u" value="0x600002E" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0013" >
+          <zmp:key name="Title" type="s" value="Display...\Hide" />
+          <zmp:key name="Key" type="u" value="0x6000048" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0014" >
+          <zmp:key name="Title" type="s" value="Modify...\Insert" />
+          <zmp:key name="Key" type="u" value="0x600002D" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0015" >
+          <zmp:key name="Title" type="s" value="Modify...\Move" />
+          <zmp:key name="Key" type="u" value="0x510004D" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0016" >
+          <zmp:key name="Title" type="s" value="Surface...\Normals...\Calculate" />
+          <zmp:key name="Key" type="u" value="0x6000043" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0017" >
+          <zmp:key name="Title" type="s" value="Select...\All" />
+          <zmp:key name="Key" type="u" value="0x6040041" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0018" >
+          <zmp:key name="Title" type="s" value="Select...\Invert" />
+          <zmp:key name="Key" type="u" value="0x6040049" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0019" >
+          <zmp:key name="Title" type="s" value="Select...\None" />
+          <zmp:key name="Key" type="u" value="0x6040044" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0020" >
+          <zmp:key name="Title" type="s" value="Select...\Quadr" />
+          <zmp:key name="Key" type="u" value="0x5040047" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0021" >
+          <zmp:key name="Title" type="s" value="Select...\Single" />
+          <zmp:key name="Key" type="u" value="0x6040053" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0022" >
+          <zmp:key name="Title" type="s" value="Modify...\Submesh...\Weld" />
+          <zmp:key name="Key" type="u" value="0x6000057" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0023" >
+          <zmp:key name="Title" type="s" value="Switch Auto selected mode" />
+          <zmp:key name="Key" type="u" value="0x4040020" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0024" >
+          <zmp:key name="Title" type="s" value="Editing Levels\Vertex" />
+          <zmp:key name="Key" type="u" value="0x4000031" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0025" >
+          <zmp:key name="Title" type="s" value="Editing Levels\Edge" />
+          <zmp:key name="Key" type="u" value="0x4000032" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0026" >
+          <zmp:key name="Title" type="s" value="Editing Levels\Polygon" />
+          <zmp:key name="Key" type="u" value="0x4000033" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0027" >
+          <zmp:key name="Title" type="s" value="Editing Levels\Object" />
+          <zmp:key name="Key" type="u" value="0x4000034" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0028" >
+          <zmp:key name="Title" type="s" value="Modify...\Flip" />
+          <zmp:key name="Key" type="u" value="0x6000046" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0029" >
+          <zmp:key name="Title" type="s" value="&amp;File\E&amp;xit" />
+          <zmp:key name="Key" type="u" value="0x4100058" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0030" >
+          <zmp:key name="Title" type="s" value="&amp;File\Open..." />
+          <zmp:key name="Key" type="u" value="0x408004F" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0031" >
+          <zmp:key name="Title" type="s" value="&amp;File\Save" />
+          <zmp:key name="Key" type="u" value="0x4080053" />
+        </zmp:folder>
+      
+        <zmp:folder name="Key_0032" >
+          <zmp:key name="Title" type="s" value="&amp;File\Import..." />
+          <zmp:key name="Key" type="u" value="0x4080049" />
+        </zmp:folder>
+      
+        <zmp:key name="numKeys" type="l" value="33" />
+      </zmp:folder>
+    
+      <zmp:folder name="UndoTree" >
+        <zmp:key name="x" type="l" value="213" />
+        <zmp:key name="y" type="l" value="63" />
+        <zmp:key name="cx" type="l" value="234" />
+        <zmp:key name="cy" type="l" value="271" />
+      </zmp:folder>
+    
+      <zmp:folder name="Viewports" >
+        <zmp:key name="ViewCount" type="l" value="10" />
+        <zmp:folder name="view0" >
+          <zmp:key name="kind" type="u" value="0x1D000" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0x0" />
+        </zmp:folder>
+      
+        <zmp:folder name="view1" >
+          <zmp:key name="kind" type="u" value="0x23100" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view2" >
+          <zmp:key name="kind" type="u" value="0x23200" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view3" >
+          <zmp:key name="kind" type="u" value="0x23400" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view4" >
+          <zmp:key name="kind" type="u" value="0x23900" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view5" >
+          <zmp:key name="kind" type="u" value="0x23A00" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view6" >
+          <zmp:key name="kind" type="u" value="0x23C00" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view7" >
+          <zmp:key name="kind" type="u" value="0x25000" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view8" >
+          <zmp:key name="kind" type="u" value="0x2D000" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="view9" >
+          <zmp:key name="kind" type="u" value="0x63100" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xE5E5E5" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23100" >
+          <zmp:key name="CGridLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x11" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23200" >
+          <zmp:key name="CGridLayer" type="u" value="0x4" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAllViewsActive" type="l" value="0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x11" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23400" >
+          <zmp:key name="CGridLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x10" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_1d000" >
+          <zmp:key name="CGrid3DLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="1" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAllViewsActive" type="l" value="0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x0" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_2d000" >
+          <zmp:key name="CGrid3DLayer" type="u" value="0x4" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x10" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_63100" >
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="forceBgColor" type="l" value="1" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x10" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23a00" >
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CGridLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="0" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x10" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23900" >
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CGridLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="1" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x11" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_23c00" >
+          <zmp:key name="CAllViewsActive" type="l" value="0" />
+          <zmp:key name="CGridLayer" type="u" value="0x7" />
+          <zmp:key name="forceBgColor" type="l" value="1" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x11" />
+        </zmp:folder>
+      
+        <zmp:folder name="View_25000" >
+          <zmp:key name="CAllViewsActive" type="l" value="1" />
+          <zmp:key name="CAxesTripodLayer" type="u" value="0x0" />
+          <zmp:key name="CGrid3DLayer" type="u" value="0x4" />
+          <zmp:key name="forceBgColor" type="l" value="1" />
+          <zmp:key name="BgColor" type="u" value="0xC0C0C0" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="COpenSaveService" >
+        <zmp:key name="Options" type="l" value="13" />
+        <zmp:key name="AutosaveMode" type="l" value="3" />
+        <zmp:key name="AutosaveInterval" type="l" value="4" />
+      </zmp:folder>
+    
+      <zmp:folder name="Configuration" >
+        <zmp:folder name="General" >
+          <zmp:folder name="Views" >
+            <zmp:folder name="Meshes" >
+              <zmp:key name="Per-Object wire color" type="l" value="0" />
+              <zmp:key name="Normals Length" type="s" value="0.200000" />
+              <zmp:key name="Brightness(%)" type="l" value="50" />
+              <zmp:key name="Flip visible side of RH object" type="l" value="0" />
+            </zmp:folder>
+          
+            <zmp:folder name="Nodes (common)" >
+              <zmp:key name="Axes size (pixels)" type="l" value="50" />
+              <zmp:key name="Mini-Axes(%)" type="l" value="50" />
+              <zmp:key name="Draw Bound" type="l" value="0" />
+              <zmp:key name="Draw Axes on Inactive" type="l" value="1" />
+            </zmp:folder>
+          
+            <zmp:folder name="Splines" >
+              <zmp:key name="Maximum Detalization" type="l" value="12" />
+              <zmp:key name="Default Detalization" type="l" value="4" />
+              <zmp:key name="Use autodetalization" type="l" value="1" />
+              <zmp:key name="Autodetalization Precision" type="s" value="0.900000" />
+            </zmp:folder>
+          
+            <zmp:key name="Show Tooltips on Sub-level" type="l" value="0" />
+            <zmp:folder name="Tooltips" >
+              <zmp:key name="Show on Sub-level" type="l" value="0" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="Files" >
+            <zmp:folder name=".Z3D Open/Save" >
+              <zmp:key name="Autosave Interval (minutes)" type="l" value="100000" />
+              <zmp:key name="Create multiple backups" type="l" value="1" />
+              <zmp:key name="Use Compression" type="l" value="1" />
+              <zmp:key name="Autosave Mode" type="l" value="0" />
+              <zmp:key name="Drag&amp;Drop files" type="l" value="2" />
+            </zmp:folder>
+          
+            <zmp:folder name="Merge Collisions" >
+              <zmp:key name="Materials" type="l" value="0" />
+              <zmp:key name="Objects" type="l" value="1" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="Rendering" >
+            <zmp:key name="Enable Antialiasing" type="l" value="0" />
+            <zmp:folder name="Meshes" >
+              <zmp:key name="Use Wireframe" type="l" value="0" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="Workflow" >
+            <zmp:key name="Elements activation" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Colors" >
+            <zmp:key name="Enable colors customization" type="l" value="0" />
+            <zmp:folder name="User Interface Elements" >
+              <zmp:key name="UI Elements color" type="l" value="-13221546" />
+              <zmp:key name="UI text" type="l" value="-4408132" />
+              <zmp:key name="Viewports Background" type="l" value="-13221546" />
+              <zmp:key name="UI Items semi-highlight" type="l" value="-9069" />
+              <zmp:key name="UI Elements Shadow" type="l" value="-14736080" />
+              <zmp:key name="UI Items Highlight" type="l" value="-5257992" />
+              <zmp:key name="UI Items Highlight Text" type="l" value="-16777216" />
+              <zmp:key name="UI Elements Light" type="l" value="-9008983" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:key name="Language" type="l" value="0" />
+          <zmp:key name="Compatibility" type="l" value="1" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="Textures" />
+      <zmp:folder name="ResizeableDialogs" >
+        <zmp:folder name="TexturesBrowser" >
+          <zmp:key name="cx" type="l" value="854" />
+          <zmp:key name="cy" type="l" value="481" />
+          <zmp:key name="x" type="l" value="123" />
+          <zmp:key name="y" type="l" value="226" />
+        </zmp:folder>
+      
+        <zmp:folder name="TextureLayerPropertiesEditor" >
+          <zmp:key name="cx" type="l" value="434" />
+          <zmp:key name="cy" type="l" value="280" />
+          <zmp:key name="x" type="l" value="360" />
+          <zmp:key name="y" type="l" value="398" />
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerConfiguration" >
+          <zmp:key name="cx" type="l" value="793" />
+          <zmp:key name="cy" type="l" value="461" />
+          <zmp:key name="x" type="l" value="96" />
+          <zmp:key name="y" type="l" value="129" />
+        </zmp:folder>
+      
+        <zmp:folder name="StaticPropertiesDialog" >
+          <zmp:key name="cx" type="l" value="333" />
+          <zmp:key name="cy" type="l" value="263" />
+          <zmp:key name="x" type="l" value="233" />
+          <zmp:key name="y" type="l" value="157" />
+        </zmp:folder>
+      
+        <zmp:folder name="MaterialsEditor" >
+          <zmp:key name="cx" type="l" value="530" />
+          <zmp:key name="cy" type="l" value="688" />
+          <zmp:key name="x" type="l" value="298" />
+          <zmp:key name="y" type="l" value="132" />
+        </zmp:folder>
+      
+        <zmp:folder name="PropertiesDialog" >
+          <zmp:key name="cx" type="l" value="446" />
+          <zmp:key name="cy" type="l" value="547" />
+          <zmp:key name="x" type="l" value="258" />
+          <zmp:key name="y" type="l" value="86" />
+        </zmp:folder>
+      
+        <zmp:folder name="SelectByName" >
+          <zmp:key name="cx" type="l" value="305" />
+          <zmp:key name="cy" type="l" value="356" />
+          <zmp:key name="x" type="l" value="359" />
+          <zmp:key name="y" type="l" value="129" />
+        </zmp:folder>
+      
+        <zmp:folder name="DisplayByNameStatus" >
+          <zmp:key name="cx" type="l" value="342" />
+          <zmp:key name="cy" type="l" value="377" />
+          <zmp:key name="x" type="l" value="231" />
+          <zmp:key name="y" type="l" value="266" />
+        </zmp:folder>
+      
+        <zmp:folder name="CExactTransformDialog" >
+          <zmp:key name="cx" type="l" value="401" />
+          <zmp:key name="cy" type="l" value="220" />
+          <zmp:key name="x" type="l" value="369" />
+          <zmp:key name="y" type="l" value="261" />
+        </zmp:folder>
+      
+        <zmp:folder name="MultyExport" >
+          <zmp:key name="cx" type="l" value="437" />
+          <zmp:key name="cy" type="l" value="402" />
+          <zmp:key name="x" type="l" value="294" />
+          <zmp:key name="y" type="l" value="169" />
+        </zmp:folder>
+      
+        <zmp:folder name="SelectByMaterial" >
+          <zmp:key name="cx" type="l" value="314" />
+          <zmp:key name="cy" type="l" value="474" />
+          <zmp:key name="x" type="l" value="323" />
+          <zmp:key name="y" type="l" value="239" />
+        </zmp:folder>
+      
+        <zmp:folder name="AttachMultipleNodes" >
+          <zmp:key name="cx" type="l" value="286" />
+          <zmp:key name="cy" type="l" value="253" />
+          <zmp:key name="x" type="l" value="401" />
+          <zmp:key name="y" type="l" value="296" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="AutoUpdate" >
+        <zmp:key name="Period" type="l" value="0" />
+        <zmp:key name="NextUpdate" type="s" value="23.04.2011" />
+      </zmp:folder>
+    
+      <zmp:folder name="Commands Bar" >
+        <zmp:folder name="Modify..." >
+          <zmp:key name="Move" type="u" value="0x10" />
+          <zmp:key name="Rotate" type="u" value="0x1110" />
+          <zmp:key name="Scale" type="u" value="0x11" />
+        </zmp:folder>
+      
+        <zmp:folder name="Модификации..." >
+          <zmp:key name="Rotate" type="u" value="0x11101" />
+          <zmp:key name="Scale" type="u" value="0x10" />
+          <zmp:key name="Move" type="u" value="0x10" />
+        </zmp:folder>
+      </zmp:folder>
+    
+    </zmp:folder>
+  
+    <zmp:folder name="Viewports" >
+      <zmp:folder name="Layers" >
+        <zmp:folder name="Front" >
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="Level Switcher" type="u" value="0x130004" />
+          <zmp:key name="core::ui::CGridLayer" type="u" value="0x130001" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x140002" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x130002" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x130003" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x120000" />
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100000" />
+          <zmp:key name="Elements Picker" type="u" value="0x110000" />
+          <zmp:key name="core::ui::CToolApplyLayer" type="u" value="0x120002" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+        </zmp:folder>
+      
+        <zmp:folder name="Left" />
+        <zmp:folder name="Top" >
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x120000" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x140002" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="core::ui::CGridLayer" type="u" value="0x130001" />
+          <zmp:key name="Level Switcher" type="u" value="0x130002" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x130004" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x130003" />
+          <zmp:key name="Elements Picker" type="u" value="0x110000" />
+          <zmp:key name="core::ui::CToolApplyLayer" type="u" value="0x120002" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100000" />
+        </zmp:folder>
+      
+        <zmp:folder name="Perspective" >
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100001" />
+          <zmp:key name="core::ui::CGrid3DLayer" type="u" value="0x10002" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x120000" />
+          <zmp:key name="Level Switcher" type="u" value="0x130002" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="Elements Picker" type="u" value="0x120002" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x100000" />
+          <zmp:key name="core::ui::CToolApplyLayer" type="u" value="0x110001" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x110000" />
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x130001" />
+        </zmp:folder>
+      
+        <zmp:folder name="3D" >
+          <zmp:key name="core::ui::CGrid3DLayer" type="u" value="0x10000" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x130002" />
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100000" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x130001" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x120000" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x40002" />
+          <zmp:key name="core::ui::CAxesTripodLayer" type="u" value="0x110001" />
+        </zmp:folder>
+      
+        <zmp:folder name="Bottom" />
+        <zmp:folder name="Back" />
+        <zmp:folder name="UV Mapper" />
+        <zmp:folder name="User" />
+        <zmp:folder name="Right" />
+        <zmp:folder name="Спереди" />
+        <zmp:folder name="Слева" />
+        <zmp:folder name="Сверху" />
+        <zmp:folder name="Перспектива" >
+          <zmp:key name="Quick Selection Layer" type="u" value="0x130002" />
+          <zmp:key name="Level Switcher" type="u" value="0x130001" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x130003" />
+          <zmp:key name="core::ui::CToolApplyLayer" type="u" value="0x130004" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+          <zmp:key name="core::ui::CAxesTripodLayer" type="u" value="0x110000" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x130005" />
+          <zmp:key name="core::ui::CGrid3DLayer" type="u" value="0x110002" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x140002" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x120000" />
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100000" />
+          <zmp:key name="Elements Picker" type="u" value="0x110001" />
+        </zmp:folder>
+      
+        <zmp:folder name="Изометрия" >
+          <zmp:key name="core::ui::CAxesTripodLayer" type="u" value="0x110000" />
+          <zmp:key name="core::ui::CAllViewsActive" type="u" value="0x140000" />
+          <zmp:key name="Level Switcher" type="u" value="0x130001" />
+          <zmp:key name="core::ui::CMouseWheelViewportLayer" type="u" value="0x100000" />
+          <zmp:key name="Elements Picker" type="u" value="0x110001" />
+          <zmp:key name="core::ui::CViewportMouseControlLayer" type="u" value="0x130005" />
+          <zmp:key name="core::ui::CSceneRenderLayer" type="u" value="0x120001" />
+          <zmp:key name="core::ui::CBackgroundImageLayer" type="u" value="0x130000" />
+          <zmp:key name="Quick Selection Layer" type="u" value="0x130002" />
+          <zmp:key name="core::ui::CToolApplyLayer" type="u" value="0x130004" />
+          <zmp:key name="core::ui::CPivotHelperViewportLayer" type="u" value="0x120000" />
+          <zmp:key name="core::ui::CSnappingViewportLayer" type="u" value="0x140002" />
+          <zmp:key name="core::ui::CBackgroundLayer" type="u" value="0x140001" />
+          <zmp:key name="core::ui::CStandardLightLayer" type="u" value="0x130003" />
+          <zmp:key name="core::ui::CGrid3DLayer" type="u" value="0x110002" />
+        </zmp:folder>
+      </zmp:folder>
+    </zmp:folder>
+  
+    <zmp:folder name="Tools" >
+      <zmp:folder name="UndoTree" >
+        <zmp:key name="x" type="l" value="202" />
+        <zmp:key name="y" type="l" value="63" />
+        <zmp:key name="cx" type="l" value="217" />
+        <zmp:key name="cy" type="l" value="338" />
+      </zmp:folder>
+    </zmp:folder>
+  
+    <zmp:folder name="Layout" >
+      <zmp:folder name="Views" >
+        <zmp:folder name="root" >
+          <zmp:key name="mode" type="l" value="1" />
+          <zmp:key name="width" type="l" value="655" />
+          <zmp:key name="height" type="l" value="446" />
+          <zmp:folder name="0" >
+            <zmp:key name="mode" type="l" value="0" />
+            <zmp:key name="width" type="l" value="535" />
+            <zmp:key name="height" type="l" value="370" />
+            <zmp:key name="status" type="u" value="0x3" />
+            <zmp:key name="vport" type="u" value="0x23100" />
+            <zmp:folder name="00" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="411" />
+              <zmp:key name="height" type="l" value="210" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23100" />
+            </zmp:folder>
+          
+            <zmp:folder name="01" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="429" />
+              <zmp:key name="height" type="l" value="210" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23A00" />
+            </zmp:folder>
+          
+            <zmp:folder name="02" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="411" />
+              <zmp:key name="height" type="l" value="294" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23400" />
+            </zmp:folder>
+          
+            <zmp:folder name="03" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="429" />
+              <zmp:key name="height" type="l" value="294" />
+              <zmp:key name="status" type="u" value="0x3" />
+              <zmp:key name="vport" type="u" value="0x2D000" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="1" >
+            <zmp:key name="mode" type="l" value="0" />
+            <zmp:key name="width" type="l" value="523" />
+            <zmp:key name="height" type="l" value="370" />
+            <zmp:key name="status" type="u" value="0x1" />
+            <zmp:key name="vport" type="u" value="0x23A00" />
+            <zmp:folder name="10" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="435" />
+              <zmp:key name="height" type="l" value="304" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23100" />
+            </zmp:folder>
+          
+            <zmp:folder name="11" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="430" />
+              <zmp:key name="height" type="l" value="304" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x2D000" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="2" >
+            <zmp:key name="mode" type="l" value="0" />
+            <zmp:key name="width" type="l" value="535" />
+            <zmp:key name="height" type="l" value="362" />
+            <zmp:key name="status" type="u" value="0x1" />
+            <zmp:key name="vport" type="u" value="0x23400" />
+            <zmp:folder name="20" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="217" />
+              <zmp:key name="height" type="l" value="276" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23400" />
+            </zmp:folder>
+          
+            <zmp:folder name="21" >
+              <zmp:key name="mode" type="l" value="0" />
+              <zmp:key name="width" type="l" value="211" />
+              <zmp:key name="height" type="l" value="276" />
+              <zmp:key name="status" type="u" value="0x1" />
+              <zmp:key name="vport" type="u" value="0x23400" />
+            </zmp:folder>
+          </zmp:folder>
+        
+          <zmp:folder name="3" >
+            <zmp:key name="mode" type="l" value="0" />
+            <zmp:key name="width" type="l" value="523" />
+            <zmp:key name="height" type="l" value="362" />
+            <zmp:key name="status" type="u" value="0x1" />
+            <zmp:key name="vport" type="u" value="0x2D000" />
+          </zmp:folder>
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="ControlBars@1024" >
+        <zmp:key name="Main ToolBar" type="s" value="v:1 f:0 d:e81b r:[283 x 26]@[-2 x 38]" />
+        <zmp:key name="Commands Bar" type="s" value="v:1 f:0 d:e81d r:[156 x 376]@[870 x 62]" />
+        <zmp:key name="Messaging Bar" type="s" value="v:1 f:0 d:e81e r:[876 x 68]@[-2 x 654]" />
+        <zmp:key name="Axes Mode" type="s" value="v:1 f:0 d:e81b r:[140 x 26]@[448 x 38]" />
+        <zmp:key name="Primitives" type="s" value="v:1 f:0 d:e81b r:[47 x 26]@[279 x 38]" />
+        <zmp:key name="Editing Levels" type="s" value="v:1 f:0 d:e81b r:[126 x 26]@[324 x 38]" />
+        <zmp:key name="Scene nodes browser" type="s" value="v:1 f:0 d:e81d r:[156 x 286]@[870 x 436]" />
+        <zmp:key name="Snapping" type="s" value="v:1 f:0 d:e81b r:[103 x 26]@[586 x 38]" />
+        <zmp:key name="User Selection" type="s" value="v:0 f:1 m:1 d:e81f r:[27 x 27]@[428 x 141] mr:[790, 42]" />
+        <zmp:key name="Skeleton" type="s" value="v:1 f:0 d:e81b r:[116 x 26]@[687 x 38]" />
+        <zmp:folder name="Main ToolBar_customize" >
+          <zmp:key name="Button_0" type="s" value="" />
+          <zmp:key name="Button_1" type="s" value="" />
+          <zmp:key name="Button_2" type="s" value="" />
+          <zmp:key name="Button_3" type="s" value="" />
+          <zmp:key name="Button_4" type="s" value="File Import" />
+          <zmp:key name="Button_5" type="s" value="File Export" />
+          <zmp:key name="Button_6" type="s" value="--separator--" />
+          <zmp:key name="Button_7" type="s" value="Undo" />
+          <zmp:key name="Button_8" type="s" value="Undo Browser" />
+          <zmp:key name="Button_9" type="s" value="Redo" />
+          <zmp:key name="Button_10" type="s" value="--separator--" />
+          <zmp:key name="Button_11" type="s" value="Materials Editor" />
+          <zmp:key name="Button_12" type="s" value="Textures Browser" />
+          <zmp:key name="[visibility]" type="s" value="1111111111110" />
+        </zmp:folder>
+      
+        <zmp:folder name="Snapping_customize" >
+          <zmp:key name="Button_0" type="s" value="Enable snapping" />
+          <zmp:key name="Button_1" type="s" value="Toggle snap to edges" />
+          <zmp:key name="Button_2" type="s" value="Toggle snap to vertices" />
+          <zmp:key name="Button_3" type="s" value="Toggle snap to grid" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Axes Mode_customize" >
+          <zmp:key name="Button_0" type="s" value="Axes Mode Selector" />
+          <zmp:key name="Button_1" type="s" value="X Axis Mode" />
+          <zmp:key name="Button_2" type="s" value="Y Axis Mode" />
+          <zmp:key name="Button_3" type="s" value="Z Axis Mode" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Primitives_customize" >
+          <zmp:key name="Button_0" type="s" value="Primitives" />
+          <zmp:key name="[visibility]" type="s" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Editing Levels_customize" >
+          <zmp:key name="Button_0" type="s" value="Manipulator" />
+          <zmp:key name="Button_1" type="s" value="Vertex" />
+          <zmp:key name="Button_2" type="s" value="Edge" />
+          <zmp:key name="Button_3" type="s" value="Polygon" />
+          <zmp:key name="Button_4" type="s" value="Object" />
+          <zmp:key name="[visibility]" type="s" value="11111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Skeleton_customize" >
+          <zmp:key name="Button_0" type="s" value="Next skeleton bone" />
+          <zmp:key name="Button_1" type="s" value="Previouse skeleton bone" />
+          <zmp:key name="Button_2" type="s" value="Switch skin-positioning mode on:off" />
+          <zmp:key name="Button_3" type="s" value="Skeleton" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="ControlBars@1440" >
+        <zmp:folder name="Main ToolBar_customize" >
+          <zmp:key name="Button_0" type="s" value="New scene" />
+          <zmp:key name="Button_1" type="s" value="Open file" />
+          <zmp:key name="Button_2" type="s" value="Save scene" />
+          <zmp:key name="Button_3" type="s" value="Exit" />
+          <zmp:key name="Button_4" type="s" value="File Import" />
+          <zmp:key name="Button_5" type="s" value="File Export" />
+          <zmp:key name="Button_6" type="s" value="Materials Editor" />
+          <zmp:key name="Button_7" type="s" value="Textures Browser" />
+          <zmp:key name="Button_8" type="s" value="Undo" />
+          <zmp:key name="Button_9" type="s" value="Undo Browser" />
+          <zmp:key name="Button_10" type="s" value="Redo" />
+          <zmp:key name="[visibility]" type="s" value="11111111111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Snapping_customize" >
+          <zmp:key name="Button_0" type="s" value="Enable snapping" />
+          <zmp:key name="Button_1" type="s" value="Toggle snap to edges" />
+          <zmp:key name="Button_2" type="s" value="Toggle snap to vertices" />
+          <zmp:key name="Button_3" type="s" value="Toggle snap to grid" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Axes Mode_customize" >
+          <zmp:key name="Button_0" type="s" value="Axes Mode Selector" />
+          <zmp:key name="Button_1" type="s" value="X Axis Mode" />
+          <zmp:key name="Button_2" type="s" value="Y Axis Mode" />
+          <zmp:key name="Button_3" type="s" value="Z Axis Mode" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Primitives_customize" >
+          <zmp:key name="Button_0" type="s" value="Primitives" />
+          <zmp:key name="[visibility]" type="s" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Editing Levels_customize" >
+          <zmp:key name="Button_0" type="s" value="Manipulator" />
+          <zmp:key name="Button_1" type="s" value="Vertex" />
+          <zmp:key name="Button_2" type="s" value="Edge" />
+          <zmp:key name="Button_3" type="s" value="Polygon" />
+          <zmp:key name="Button_4" type="s" value="Object" />
+          <zmp:key name="[visibility]" type="s" value="11111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Skeleton_customize" >
+          <zmp:key name="Button_0" type="s" value="Next skeleton bone" />
+          <zmp:key name="Button_1" type="s" value="Previouse skeleton bone" />
+          <zmp:key name="Button_2" type="s" value="Switch skin-positioning mode on:off" />
+          <zmp:key name="Button_3" type="s" value="Skeleton" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:key name="Main ToolBar" type="s" value="v:1 f:0 d:e81b r:[290 x 26]@[-2 x 38]" />
+        <zmp:key name="Commands Bar" type="s" value="v:1 f:0 d:e81d r:[236 x 790]@[1206 x 62]" />
+        <zmp:key name="Messaging Bar" type="s" value="v:1 f:0 d:e81e r:[982 x 105]@[-2 x 747]" />
+        <zmp:key name="Snapping" type="s" value="v:1 f:0 d:e81b r:[103 x 26]@[603 x 38]" />
+        <zmp:key name="Axes Mode" type="s" value="v:1 f:0 d:e81b r:[150 x 26]@[410 x 38]" />
+        <zmp:key name="Primitives" type="s" value="v:1 f:0 d:e81b r:[47 x 26]@[558 x 38]" />
+        <zmp:key name="Editing Levels" type="s" value="v:1 f:0 d:e81b r:[126 x 26]@[286 x 38]" />
+        <zmp:key name="Scene nodes browser" type="s" value="v:1 f:0 d:e81d r:[232 x 790]@[976 x 62]" />
+        <zmp:key name="Skeleton" type="s" value="v:1 f:0 d:e81b r:[116 x 26]@[704 x 38]" />
+        <zmp:key name="User Selection" type="s" value="v:0 f:1 m:0 d:e81f r:[24 x 27]@[100 x 100] mr:[0, 0]" />
+      </zmp:folder>
+    
+      <zmp:folder name="ControlBars@1280" >
+        <zmp:key name="Main ToolBar" type="s" value="v:1 f:0 d:e81b r:[306 x 26]@[-2 x 43]" />
+        <zmp:key name="Commands Bar" type="s" value="v:1 f:0 d:e81d r:[215 x 538]@[1067 x 67]" />
+        <zmp:key name="Messaging Bar" type="s" value="v:1 f:0 d:e81e r:[1073 x 83]@[-2 x 897]" />
+        <zmp:key name="Axes Mode" type="s" value="v:1 f:0 d:e81b r:[150 x 26]@[347 x 43]" />
+        <zmp:key name="Primitives" type="s" value="v:1 f:0 d:e81b r:[47 x 26]@[302 x 43]" />
+        <zmp:key name="Editing Levels" type="s" value="v:1 f:0 d:e81b r:[126 x 26]@[495 x 43]" />
+        <zmp:key name="Scene nodes browser" type="s" value="v:1 f:0 d:e81d r:[215 x 377]@[1067 x 603]" />
+        <zmp:key name="Snapping" type="s" value="v:1 f:0 d:e81b r:[103 x 26]@[619 x 43]" />
+        <zmp:key name="User Selection" type="s" value="v:0 f:1 m:0 d:e81f r:[29 x 34]@[100 x 100] mr:[0, 0]" />
+        <zmp:key name="Skeleton" type="s" value="v:1 f:0 d:e81b r:[116 x 26]@[720 x 43]" />
+        <zmp:folder name="Main ToolBar_customize" >
+          <zmp:key name="Button_0" type="s" value="New scene" />
+          <zmp:key name="Button_1" type="s" value="Open file" />
+          <zmp:key name="Button_2" type="s" value="Save scene" />
+          <zmp:key name="Button_3" type="s" value="Exit" />
+          <zmp:key name="Button_4" type="s" value="File Import" />
+          <zmp:key name="Button_5" type="s" value="File Export" />
+          <zmp:key name="Button_6" type="s" value="--separator--" />
+          <zmp:key name="Button_7" type="s" value="Undo" />
+          <zmp:key name="Button_8" type="s" value="Undo Browser" />
+          <zmp:key name="Button_9" type="s" value="Redo" />
+          <zmp:key name="Button_10" type="s" value="--separator--" />
+          <zmp:key name="Button_11" type="s" value="Textures Browser" />
+          <zmp:key name="Button_12" type="s" value="Materials Editor" />
+          <zmp:key name="[visibility]" type="s" value="1111111111111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Snapping_customize" >
+          <zmp:key name="Button_0" type="s" value="Enable snapping" />
+          <zmp:key name="Button_1" type="s" value="Toggle snap to edges" />
+          <zmp:key name="Button_2" type="s" value="Toggle snap to vertices" />
+          <zmp:key name="Button_3" type="s" value="Toggle snap to grid" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Axes Mode_customize" >
+          <zmp:key name="Button_0" type="s" value="Axes Mode Selector" />
+          <zmp:key name="Button_1" type="s" value="X Axis Mode" />
+          <zmp:key name="Button_2" type="s" value="Y Axis Mode" />
+          <zmp:key name="Button_3" type="s" value="Z Axis Mode" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Primitives_customize" >
+          <zmp:key name="Button_0" type="s" value="Primitives" />
+          <zmp:key name="[visibility]" type="s" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Editing Levels_customize" >
+          <zmp:key name="Button_0" type="s" value="Manipulator" />
+          <zmp:key name="Button_1" type="s" value="Vertex" />
+          <zmp:key name="Button_2" type="s" value="Edge" />
+          <zmp:key name="Button_3" type="s" value="Polygon" />
+          <zmp:key name="Button_4" type="s" value="Object" />
+          <zmp:key name="[visibility]" type="s" value="11111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Skeleton_customize" >
+          <zmp:key name="Button_0" type="s" value="Next skeleton bone" />
+          <zmp:key name="Button_1" type="s" value="Previouse skeleton bone" />
+          <zmp:key name="Button_2" type="s" value="Switch skin-positioning mode on:off" />
+          <zmp:key name="Button_3" type="s" value="Skeleton" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Главная_customize" >
+          <zmp:key name="Button_0" type="s" value="Новая сцена" />
+          <zmp:key name="Button_1" type="s" value="Открыть" />
+          <zmp:key name="Button_2" type="s" value="Сохранить" />
+          <zmp:key name="Button_3" type="s" value="Выйти" />
+          <zmp:key name="Button_4" type="s" value="Импорт файла" />
+          <zmp:key name="Button_5" type="s" value="Экспорт файла" />
+          <zmp:key name="Button_6" type="s" value="Редактор материалов" />
+          <zmp:key name="Button_7" type="s" value="Менеджер текстур" />
+          <zmp:key name="Button_8" type="s" value="Undo" />
+          <zmp:key name="Button_9" type="s" value="Undo Browser" />
+          <zmp:key name="Button_10" type="s" value="Redo" />
+          <zmp:key name="[visibility]" type="s" value="11111111111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Привязки_customize" >
+          <zmp:key name="Button_0" type="s" value="Включить работу привязок" />
+          <zmp:key name="Button_1" type="s" value="Включить привязку к рёбрам" />
+          <zmp:key name="Button_2" type="s" value="Включить привязку к вершинам" />
+          <zmp:key name="Button_3" type="s" value="Включить привязку к сетке" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Огран. осей_customize" >
+          <zmp:key name="Button_0" type="s" value="Axes Mode Selector" />
+          <zmp:key name="Button_1" type="s" value="Модификации по оси X" />
+          <zmp:key name="Button_2" type="s" value="Модификации по оси Y" />
+          <zmp:key name="Button_3" type="s" value="Модификации по оси Z" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Примитивы_customize" >
+          <zmp:key name="Button_0" type="s" value="Примитивы" />
+          <zmp:key name="[visibility]" type="s" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Уровни редактирования_customize" >
+          <zmp:key name="Button_0" type="s" value="Манипуляторы" />
+          <zmp:key name="Button_1" type="s" value="Вершины" />
+          <zmp:key name="Button_2" type="s" value="Рёбра" />
+          <zmp:key name="Button_3" type="s" value="Полигоны" />
+          <zmp:key name="Button_4" type="s" value="Объекты" />
+          <zmp:key name="[visibility]" type="s" value="11111" />
+        </zmp:folder>
+      
+        <zmp:folder name="Скелет_customize" >
+          <zmp:key name="Button_0" type="s" value="Следующая кость" />
+          <zmp:key name="Button_1" type="s" value="Предыдущая кость" />
+          <zmp:key name="Button_2" type="s" value="Режим позиционирования" />
+          <zmp:key name="Button_3" type="s" value="Группа привязок" />
+          <zmp:key name="[visibility]" type="s" value="1111" />
+        </zmp:folder>
+      
+        <zmp:key name="Главная" type="s" value="v:1 f:0 d:e81b r:[290 x 26]@[-2 x 43]" />
+        <zmp:key name="Инструменты" type="s" value="v:1 f:0 d:e81d r:[176 x 457]@[1106 x 67]" />
+        <zmp:key name="Лог и сообщения" type="s" value="v:1 f:0 d:e81e r:[1112 x 120]@[-2 x 860]" />
+        <zmp:key name="Привязки" type="s" value="v:1 f:0 d:e81b r:[103 x 26]@[603 x 43]" />
+        <zmp:key name="Огран. осей" type="s" value="v:1 f:0 d:e81b r:[150 x 26]@[410 x 43]" />
+        <zmp:key name="Примитивы" type="s" value="v:1 f:0 d:e81b r:[47 x 26]@[558 x 43]" />
+        <zmp:key name="Уровни редактирования" type="s" value="v:1 f:0 d:e81b r:[126 x 26]@[286 x 43]" />
+        <zmp:key name="Браузер объектов" type="s" value="v:1 f:0 d:e81d r:[176 x 458]@[1106 x 522]" />
+        <zmp:key name="Скелет" type="s" value="v:1 f:0 d:e81b r:[116 x 26]@[704 x 43]" />
+        <zmp:key name="Группы выделения" type="s" value="v:0 f:1 m:0 d:e81f r:[29 x 31]@[100 x 100] mr:[0, 0]" />
+        <zmp:key name="Animation Bar" type="s" value="v:1 f:0 d:e81e r:[1073 x 91]@[-2 x 808]" />
+      </zmp:folder>
+    </zmp:folder>
+  
+    <zmp:folder name="Preference" >
+      <zmp:folder name="Tree" >
+        <zmp:folder name="Scene nodes browser_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="114" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Materials Editor_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Selection Properties_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Property" />
+            <zmp:key name="width" type="l" value="199" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Key Location" />
+            <zmp:key name="width" type="l" value="260" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="165" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_03EA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Layer" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Description" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Textures Browser_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Texture" />
+            <zmp:key name="width" type="l" value="171" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Size" />
+            <zmp:key name="width" type="l" value="80" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Format" />
+            <zmp:key name="width" type="l" value="80" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_03F2" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Property" />
+            <zmp:key name="width" type="l" value="217" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="183" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_03F2" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Property" />
+            <zmp:key name="width" type="l" value="217" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="183" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Key Location" />
+            <zmp:key name="width" type="l" value="260" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="165" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_03EA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Layer" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Description" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_03F2" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Property" />
+            <zmp:key name="width" type="l" value="217" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="183" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Key Location" />
+            <zmp:key name="width" type="l" value="300" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_03EA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Layer" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Description" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03F2" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Property" />
+            <zmp:key name="width" type="l" value="217" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="183" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Key Location" />
+            <zmp:key name="width" type="l" value="260" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="165" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03EA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Layer" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Description" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="226" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Менеджер текстур_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Texture" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Size" />
+            <zmp:key name="width" type="l" value="80" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Format" />
+            <zmp:key name="width" type="l" value="80" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_03F2" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Опция" />
+            <zmp:key name="width" type="l" value="217" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Установленное значение" />
+            <zmp:key name="width" type="l" value="183" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Ключи настроек" />
+            <zmp:key name="width" type="l" value="300" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Значение" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_03EA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Слой" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Описание (функции)" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="226" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Редактор материалов_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="311" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Свойства выделенного_03E9" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Свойство" />
+            <zmp:key name="width" type="l" value="199" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Значение" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="MultyDialogDisplayService" >
+        <zmp:folder name="Materials Editor_03EA" >
+          <zmp:folder name="Basic Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Alpha Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Extensions" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Texture Layers" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_03EB" >
+          <zmp:folder name="Properties" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Save As_046A" >
+          <zmp:folder name="PSM Filter Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Open_046A" >
+          <zmp:folder name="PSM Filter Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Import_046A" >
+          <zmp:folder name="XPand Rally 3DA Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Flat Out .bgm Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Richard Burns Rally .sgc Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="PSM Filter Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="MotoGranPri2 .bgm Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="GTA San Andreas .DFF Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="rFactor .GMT Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="3DS" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="ISI gMotor .GMT Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="RaceDriver .P3D Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="18 Wheels of Steel : Convoy" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Test Drive Unlimited Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="NFS:Carbon .BIN Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="GTAIV .wft Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="18 Wheels of Steel : PMG" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="NFS:Shift Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="ClippingPoint .VRT Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Wavefront .OBJ Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="NFS:Hot Pursuit 2010 .BIN Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Export_046A" >
+          <zmp:folder name="PSM Filter Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="XPand Rally 3DA Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Flat Out .bgm Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Richard Burns Rally .sgc Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="MotoGranPri2 .bgm Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="GTA San Andreas .DFF Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="rFactor .GMT Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="ISI gMotor .GMT Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="3DS" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Test Drive Unlimited Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="GTAIV .wft Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="NFS:Shift Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Wavefront .OBJ Parameters" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="18 Wheels of Steel : PMG" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Virtual Tuning .VMSH Parameters" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_03EB" >
+          <zmp:folder name="Properties" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_03EB" >
+          <zmp:folder name="Properties" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03EB" >
+          <zmp:folder name="Properties" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_03EB" >
+          <zmp:folder name="Настройки" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Редактор материалов_03EA" >
+          <zmp:folder name="Цвет и освещенность" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Параметры прозрачности" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Расширения" >
+            <zmp:key name="show" type="l" value="0" />
+          </zmp:folder>
+        
+          <zmp:folder name="Слои текстур" >
+            <zmp:key name="show" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="List" >
+        <zmp:folder name="Materials Editor_03FA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="50" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Hint" />
+            <zmp:key name="width" type="l" value="250" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_0065" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Location" />
+            <zmp:key name="width" type="l" value="216" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Combination" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Textures Browser_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Texture" />
+            <zmp:key name="width" type="l" value="210" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Size" />
+            <zmp:key name="width" type="l" value="80" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Format" />
+            <zmp:key name="width" type="l" value="0" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Attach Multiple Nodes:_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="266" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="216" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Modify Status of nodes:_FFFFFFFF" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="325" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Commands Bar_FFFFFFFF" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="111" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Select by name:_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="176" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Path" />
+            <zmp:key name="width" type="l" value="303" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Always Use" />
+            <zmp:key name="width" type="l" value="100" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Selection Properties_03F6" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Option" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Hint" />
+            <zmp:key name="width" type="l" value="250" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Select by material_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="274" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Configuration_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Module Name" />
+            <zmp:key name="width" type="l" value="217" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Located In" />
+            <zmp:key name="width" type="l" value="89" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Version" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Open_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Save As_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="155" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="209" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Add per-file information_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="118" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="User Selection_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="31" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Primitive options_03F6" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Save_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Select by name:_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="160" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Merge..._0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="178" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Merge_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_0065" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Location" />
+            <zmp:key name="width" type="l" value="216" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Combination" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Module Name" />
+            <zmp:key name="width" type="l" value="217" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Located In" />
+            <zmp:key name="width" type="l" value="89" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Version" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="About_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Path" />
+            <zmp:key name="width" type="l" value="303" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Always Use" />
+            <zmp:key name="width" type="l" value="100" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_0065" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Location" />
+            <zmp:key name="width" type="l" value="216" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Combination" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Module Name" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Located In" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Version" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Device_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Path" />
+            <zmp:key name="width" type="l" value="303" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Always Use" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Import_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Option" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="40" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Multiple files export_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Option" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="40" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Multiple files export_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Node" />
+            <zmp:key name="width" type="l" value="80" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Target File" />
+            <zmp:key name="width" type="l" value="120" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Export_03ED" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Option" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="40" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_0065" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Location" />
+            <zmp:key name="width" type="l" value="216" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Combination" />
+            <zmp:key name="width" type="l" value="100" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Module Name" />
+            <zmp:key name="width" type="l" value="217" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Located In" />
+            <zmp:key name="width" type="l" value="89" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Version" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="ZModelerMainWindow_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Path" />
+            <zmp:key name="width" type="l" value="303" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Always Use" />
+            <zmp:key name="width" type="l" value="100" />
+            <zmp:key name="sort" type="l" value="1" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Save the scene?_03F6" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Name" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Import_03EE" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Option" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="300" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Изменение статуса объектов:_FFFFFFFF" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="325" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Менеджер текстур_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Файл" />
+            <zmp:key name="width" type="l" value="210" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Размеры" />
+            <zmp:key name="width" type="l" value="80" />
+            <zmp:key name="sort" type="l" value="-1" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Формат" />
+            <zmp:key name="width" type="l" value="0" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Редактор материалов_03FA" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Value" />
+            <zmp:key name="width" type="l" value="50" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Hint" />
+            <zmp:key name="width" type="l" value="250" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Сохранить изменения?_03F6" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Параметр" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Значение" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_0065" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Инструменты" />
+            <zmp:key name="width" type="l" value="216" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Комбинация клавиш" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Имя файла" />
+            <zmp:key name="width" type="l" value="200" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="В папке" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_2" >
+            <zmp:key name="title" type="s" value="Версия" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Конфигурация_03E8" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Путь" />
+            <zmp:key name="width" type="l" value="303" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Использовать всегда" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Группы выделения_03F1" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="" />
+            <zmp:key name="width" type="l" value="35" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Сохранить_0067" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Параметр" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Значение" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      
+        <zmp:folder name="Совйства примитива_03F6" >
+          <zmp:folder name="Column_0" >
+            <zmp:key name="title" type="s" value="Параметр" />
+            <zmp:key name="width" type="l" value="100" />
+          </zmp:folder>
+        
+          <zmp:folder name="Column_1" >
+            <zmp:key name="title" type="s" value="Значение" />
+            <zmp:key name="width" type="l" value="150" />
+          </zmp:folder>
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="Materials Editor" >
+        <zmp:folder name="Layers Editor" >
+          <zmp:key name="Mode" type="l" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Alpha Presets" >
+          <zmp:key name="Standard Alpha Blend" type="u" value="0x60005" />
+          <zmp:key name="Non-aplha blend" type="u" value="0x40003" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="Engine" >
+        <zmp:key name="DepthFormat" type="l" value="75" />
+        <zmp:key name="VertexProcess" type="l" value="1" />
+      </zmp:folder>
+    
+      <zmp:folder name="Filters" >
+        <zmp:folder name="Grand Theft Auto: DFF" >
+          <zmp:key name="Textures" type="l" value="1" />
+          <zmp:key name="Primary Color" type="u" value="0xFFFFFFFF" />
+          <zmp:key name="Secondary Color" type="u" value="0xFF824111" />
+          <zmp:key name="Dummies Color" type="u" value="0xFF008000" />
+          <zmp:key name="Detect Lights" type="l" value="0" />
+          <zmp:key name="Respect Root" type="l" value="0" />
+          <zmp:key name="Format" type="u" value="0x1803FFFF" />
+        </zmp:folder>
+      
+        <zmp:folder name="3ds" >
+          <zmp:key name="ConvertAxes" type="l" value="1" />
+          <zmp:key name="MasterScale" type="l" value="100" />
+        </zmp:folder>
+      
+        <zmp:folder name="RaceDriver3 .P3D" >
+          <zmp:key name="Merge Meshes" type="s" value="1" />
+          <zmp:key name="Disable Bumpness" type="s" value="1" />
+          <zmp:key name="Disable Specular" type="s" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="18WosConvoy" >
+          <zmp:key name="PMC" type="l" value="0" />
+          <zmp:key name="PMD" type="l" value="0" />
+          <zmp:key name="MAT" type="l" value="0" />
+          <zmp:key name="TOBJ" type="l" value="0" />
+          <zmp:key name="BASE" type="s" value="C:\Documents\German Truck Simulator" />
+          <zmp:key name="Version" type="l" value="3" />
+          <zmp:folder name="Shaders" >
+            <zmp:key name="dif_lum.over" type="s" value="dif_lum.over" />
+            <zmp:key name="dif_lum" type="s" value="dif_lum" />
+            <zmp:key name="dif_spec" type="s" value="dif_spec" />
+            <zmp:key name="dif_spec.over" type="s" value="dif_spec.over" />
+            <zmp:key name="dif_spec.add.env" type="s" value="dif_spec.add.env" />
+            <zmp:key name="dif_spec.add.env.over" type="s" value="dif_spec.add.env.over" />
+          </zmp:folder>
+        
+          <zmp:key name="AnimLen" type="l" value="120" />
+          <zmp:key name="MergeModels" type="l" value="1" />
+        </zmp:folder>
+      
+        <zmp:folder name="Test Drive Unlimited .BNK" >
+          <zmp:key name="Lookup for textures" type="s" value="1" />
+          <zmp:key name="Force object normals" type="s" value="1" />
+          <zmp:key name="Lock file" type="s" value="0" />
+          <zmp:key name="Save Thumbnail" type="s" value="0" />
+        </zmp:folder>
+      
+        <zmp:folder name="GTA IV" >
+          <zmp:key name="Default shader prefix" type="s" value="gta_vehicle_" />
+          <zmp:key name="Textures" type="l" value="1" />
+          <zmp:key name="Sliced Model" type="l" value="1" />
+          <zmp:key name="Collision" type="l" value="1" />
+          <zmp:key name="MaterialsReuse" type="l" value="0" />
+          <zmp:key name="Materials Reuse" type="l" value="0" />
+          <zmp:key name="Store Textures" type="l" value="1" />
+          <zmp:key name="Textures Prefix" type="l" value="-1" />
+        </zmp:folder>
+      
+        <zmp:folder name="EA NFS Shift" >
+          <zmp:key name="Folder" type="s" value="C:\Games\NFS Shift" />
+          <zmp:key name="Resource" type="s" value="vehicles" />
+          <zmp:key name="EnvMap" type="s" value="chrome.dds" />
+          <zmp:key name="Lock" type="l" value="1" />
+          <zmp:key name="Thumbnail" type="l" value="1" />
+          <zmp:key name="Environment" type="l" value="1" />
+          <zmp:key name="Disable Bump" type="l" value="1" />
+          <zmp:key name="Create XML .VHF" type="l" value="0" />
+        </zmp:folder>
+      
+        <zmp:folder name="ClippingPoint" >
+          <zmp:key name="Use Materials" type="l" value="1" />
+          <zmp:key name="Reflections" type="s" value="chrome.dds" />
+        </zmp:folder>
+      
+        <zmp:folder name="FlatOut" >
+          <zmp:key name="Version" type="l" value="65540" />
+        </zmp:folder>
+      
+        <zmp:folder name="WavefrontOBJ" >
+          <zmp:key name="Split" type="l" value="0" />
+          <zmp:key name="Use Materials" type="l" value="1" />
+          <zmp:key name="Optimize" type="l" value="0" />
+        </zmp:folder>
+      
+        <zmp:folder name="VirtualTuning" >
+          <zmp:key name="Root" type="s" value="" />
+        </zmp:folder>
+      
+        <zmp:folder name="Test Drive Unlimited 2 .3dg" >
+          <zmp:key name="Lookup for textures" type="s" value="1" />
+          <zmp:key name="Force object normals" type="s" value="1" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:folder name="Texture Layer Presets" >
+        <zmp:key name="Mix with previouse" type="u" value="0x8510851" />
+        <zmp:key name="High-level additive" type="u" value="0x8510E51" />
+        <zmp:key name="Low-level additive" type="u" value="0x8513251" />
+        <zmp:key name="Mix with previouse, no alpha" type="u" value="0x4510851" />
+        <zmp:key name="Low-level additive, no alpha" type="u" value="0x6893289" />
+        <zmp:key name="Opacity-based additive" type="u" value="0x8511851" />
+        <zmp:key name="Bump map" type="u" value="0x8513051" />
+        <zmp:key name="Alpha-based mix with previouse" type="u" value="0x8892089" />
+        <zmp:key name="Alpha-based additive" type="u" value="0x8892489" />
+        <zmp:key name="GTA4: Specular" type="u" value="0x8513311" />
+      </zmp:folder>
+    
+      <zmp:key name="QuickSelection" type="l" value="0" />
+      <zmp:folder name="Tools" >
+        <zmp:folder name="Quick Rotate" >
+          <zmp:key name="Value" type="l" value="4200" />
+        </zmp:folder>
+      </zmp:folder>
+    
+      <zmp:key name="Compatibility" type="s" value="NFS:Shift Compatibility" />
+    </zmp:folder>
+  
+    <zmp:folder name="DevicesManager" >
+    </zmp:folder>
+  </profile>
