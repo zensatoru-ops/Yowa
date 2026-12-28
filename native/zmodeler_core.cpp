@@ -50,6 +50,14 @@ bool import_obj(const char* path, Scene& scene, std::string& error) {
     }
     if (!mesh.positions.empty() || !mesh.faces.empty()) scene.meshes.push_back(std::move(mesh));
     if (scene.meshes.empty()) { error = "OBJ contains no mesh data"; return false; }
+    for (const auto& parsed_mesh : scene.meshes) {
+        for (const auto& face : parsed_mesh.faces) {
+            if (face.a >= parsed_mesh.positions.size() || face.b >= parsed_mesh.positions.size() || face.c >= parsed_mesh.positions.size()) {
+                error = "Face index exceeds mesh vertex count";
+                return false;
+            }
+        }
+    }
     return true;
 }
 
