@@ -28,6 +28,7 @@ class MainActivity : Activity() {
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(10, 10, 10, 10) }
         status = TextView(this).apply { text = nativeStatus(); setPadding(0, 4, 0, 4) }
         viewport = ZmSurfaceView()
+        viewport.setEGLConfigChooser(8, 8, 8, 8, 16, 0)
         viewport.setOnTouchListener { _, event ->
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> { lastX = event.x; lastY = event.y; twoFinger = false; true }
