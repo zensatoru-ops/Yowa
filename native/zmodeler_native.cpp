@@ -1,6 +1,7 @@
 #include "zmodeler_core.hpp"
 #include <jni.h>
 #include <GLES3/gl3.h>
+#include <android/log.h>
 #include <algorithm>
 #include <cmath>
 #include <mutex>
@@ -8,6 +9,7 @@
 #include <vector>
 
 namespace {
+constexpr char LOG_TAG[] = "ZModelerNative";
 std::mutex state_mutex;
 zm::Scene scene;
 GLuint program = 0, vertex_buffer = 0;
@@ -16,7 +18,7 @@ float yaw = 0.7f, pitch = 0.45f, distance = 5.0f, pan_x = 0.0f, pan_y = 0.0f;
 bool wireframe = false, show_grid = true;
 const char* vertex_src = "#version 300 es\nlayout(location=0) in vec3 p; uniform mat4 mvp; void main(){gl_Position=mvp*vec4(p,1.0);}";
 const char* fragment_src = "#version 300 es\nprecision mediump float; uniform vec4 u_color; out vec4 c; void main(){c=u_color;}";
-GLuint shader(GLenum type, const char* source) { GLuint s=glCreateShader(type); glShaderSource(s,1,&source,nullptr); glCompileShader(s); GLint ok=0; glGetShaderiv(s,GL_COMPILE_STATUS,&ok); if(!ok){glDeleteShader(s);return 0;} return s; }
+GLuint shader(GLenum type, const char* source) { GLuint s=glCreateShader(type); glShaderSource(s,1,&source,nullptr); glCompileShader(s); GLint ok=0; glGetShaderiv(s,GL_COMPILE_STATUS,&ok); if(!ok){char log[512]{};glGetShaderInfoLog(s,sizeof(log),nullptr,log);__android_log_print(ANDROID_LOG_ERROR,LOG_TAG,"shader compile failed: %s",log);glDeleteShader(s);return 0;} return s; }
 void identity(float* m){std::fill(m,m+16,0.f);m[0]=m[5]=m[10]=m[15]=1.f;}
 void mul(float* out,const float* a,const float* b){float r[16]{};for(int c=0;c<4;c++)for(int row=0;row<4;row++)for(int k=0;k<4;k++)r[c*4+row]+=a[k*4+row]*b[c*4+k];std::copy(r,r+16,out);}
 void projection(float* m,float aspect){std::fill(m,m+16,0.f);float f=1.f/std::tan(.5f);m[0]=f/aspect;m[5]=f;m[10]=-1.001f;m[11]=-1.f;m[14]=-.2001f;}
@@ -25,7 +27,7 @@ void ensure_scene(){if(scene.meshes.empty())zm::make_demo_scene(scene);}
 void add_line(std::vector<float>& v,float x1,float y1,float z1,float x2,float y2,float z2){v.insert(v.end(),{x1,y1,z1,x2,y2,z2});}
 }
 extern "C" JNIEXPORT jstring JNICALL Java_com_example_zmodeler_MainActivity_nativeStatus(JNIEnv* e,jobject){return e->NewStringUTF("Native ARM64 engine ready — OpenGL ES 3");}
-extern "C" JNIEXPORT void JNICALL Java_com_example_zmodeler_MainActivity_nativeSurfaceCreated(JNIEnv*,jobject){std::lock_guard<std::mutex> lock(state_mutex);ensure_scene();if(program)glDeleteProgram(program);if(vertex_buffer)glDeleteBuffers(1,&vertex_buffer);GLuint vs=shader(GL_VERTEX_SHADER,vertex_src),fs=shader(GL_FRAGMENT_SHADER,fragment_src);if(!vs||!fs)return;program=glCreateProgram();glAttachShader(program,vs);glAttachShader(program,fs);glLinkProgram(program);glDeleteShader(vs);glDeleteShader(fs);glGenBuffers(1,&vertex_buffer);glEnable(GL_DEPTH_TEST);glClearColor(.07f,.08f,.1f,1.f);}
+extern "C" JNIEXPORT void JNICALL Java_com_example_zmodeler_MainActivity_nativeSurfaceCreated(JNIEnv*,jobject){std::lock_guard<std::mutex> lock(state_mutex);ensure_scene();if(program)glDeleteProgram(program);if(vertex_buffer)glDeleteBuffers(1,&vertex_buffer);GLuint vs=shader(GL_VERTEX_SHADER,vertex_src),fs=shader(GL_FRAGMENT_SHADER,fragment_src);if(!vs||!fs)return;program=glCreateProgram();glAttachShader(program,vs);glAttachShader(program,fs);glLinkProgram(program);GLint linked=GL_FALSE;glGetProgramiv(program,GL_LINK_STATUS,&linked);if(linked!=GL_TRUE){char log[512]{};glGetProgramInfoLog(program,sizeof(log),nullptr,log);__android_log_print(ANDROID_LOG_ERROR,LOG_TAG,"program link failed: %s",log);glDeleteProgram(program);program=0;}glDeleteShader(vs);glDeleteShader(fs);glGenBuffers(1,&vertex_buffer);glEnable(GL_DEPTH_TEST);glClearColor(.07f,.08f,.1f,1.f);}
 extern "C" JNIEXPORT void JNICALL Java_com_example_zmodeler_MainActivity_nativeSurfaceChanged(JNIEnv*,jobject,jint w,jint h){std::lock_guard<std::mutex> lock(state_mutex);width=std::max(1,(int)w);height=std::max(1,(int)h);glViewport(0,0,width,height);}
 extern "C" JNIEXPORT void JNICALL Java_com_example_zmodeler_MainActivity_nativeDrawFrame(JNIEnv*,jobject){std::lock_guard<std::mutex> lock(state_mutex);ensure_scene();glClear(GL_COLOR_BUFFER_BIT|GL_DEPTH_BUFFER_BIT);if(!program || vertex_buffer == 0)return;float p[16],v[16],mvp[16];projection(p,(float)width/height);view(v);mul(mvp,p,v);glUseProgram(program);glUniformMatrix4fv(glGetUniformLocation(program,"mvp"),1,GL_FALSE,mvp);glUniform4f(glGetUniformLocation(program,"u_color"),.25f,.65f,.95f,1.f);std::vector<float> vertices;if(show_grid){for(int i=-10;i<=10;i++){add_line(vertices,(float)i/2,-1,0,(float)i/2,1,0);add_line(vertices,-5,0,(float)i/2,5,0,(float)i/2);}}for(const auto& mesh:scene.meshes) for(const auto& f:mesh.faces) {
     const auto& a=mesh.positions[f.a]; const auto& b=mesh.positions[f.b]; const auto& c=mesh.positions[f.c];

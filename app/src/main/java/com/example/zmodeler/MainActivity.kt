@@ -4,7 +4,9 @@ import android.app.Activity
 import android.content.Intent
 import android.net.Uri
 import android.opengl.GLSurfaceView
+import android.opengl.GLES20
 import android.os.Bundle
+import android.widget.Toast
 import android.view.MotionEvent
 import android.widget.Button
 import android.widget.LinearLayout
@@ -20,7 +22,9 @@ class MainActivity : Activity() {
 
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
-        System.loadLibrary("zmodeler_native")
+        try { System.loadLibrary("zmodeler_native") } catch (error: UnsatisfiedLinkError) {
+            Toast.makeText(this, "Native engine unavailable: ${error.message}", Toast.LENGTH_LONG).show()
+        }
         buildUi()
     }
 
