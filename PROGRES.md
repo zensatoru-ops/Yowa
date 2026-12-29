@@ -103,7 +103,11 @@ di HP → build Android **hanya lewat GitHub Actions**.
     operasi OBJ (`loadObj/saveObj`) juga dilog.
   - Rust: ring buffer log 200 baris (`gl.rs`), `log_error` mirror ke logcat + buffer,
     JNI `nativeDrainLog(): String` → total **16 simbol JNI**.
-  - CI run **52553816878 → success** (`app-debug.apk` 1.247.678 B, `libzmodeler_native.so` 410.544 B).
+  - **Export otomatis**: `Diagnostics.exportLog` menulis log ke **`/sdcard/Download/zmodeler-log.txt`**
+    (Android 10+ lewat MediaStore Downloads; perangkat lama ke folder download eksternal app).
+    Ditulis saat `onCreate` (sebelum `loadLibrary`), saat crash, dan tiap kali Logs dibuka —
+    jadi tetap ada walau app langsung FC.
+  - CI run **52555547121 → success** (`app-debug.apk` 1.247.678 B, classes3.dex 33.840 B).
 
 ## 4. Yang BELUM (jangan diklaim selesai)
 
@@ -159,8 +163,8 @@ Inventaris lengkap: `re_inventory.json`. Laporan RE sebelumnya:
 ## 6. Langkah berikutnya (urutan usulan)
 
 1. **Uji APK di HP** — unduh artefak CI, install, buka app.
-   Kalau FC: buka app lagi (crash sebelumnya otomatis masuk log), tekan **Logs** → **Share logs**,
-   kirim teksnya ke chat. Tidak perlu adb.
+   Kalau FC: buka **File Manager → Download → `zmodeler-log.txt`** lalu kirim isinya
+   (atau buka app lagi → tekan **Logs** → **Share logs**). Tidak perlu adb.
 2. Kalau runtime OK: rapikan UI (tombol Grid/Wireframe/Zoom sudah ada), tambah pan 2 jari
    yang benar (sekarang masih pakai `lastX/lastY` untuk kedua mode).
 3. **Pembaca `.z3d`** — mulai dari yang paling sederhana: walau tanpa decompile penuh,
