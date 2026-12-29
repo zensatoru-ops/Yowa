@@ -55,7 +55,7 @@ Masalah dari user: "tampilan macam apa ini" — viewport terlihat miring/ngawur.
 | 52553816878 | sukses | tambah Diagnostics (log in-app), 16 simbol |
 | 52555547121 | sukses | log diekspor ke `/sdcard/Download/zmodeler-log.txt` |
 | 52629899598 | sukses | perbaikan crash `setEGLConfigChooser` sebelum `setRenderer` |
-| (sesudah ini) | — | build untuk perbaikan render 2026-12-30 (lihat `gh run list --limit 1`) |
+| 52639968014 | sukses | perbaikan render (proyeksi standar, look-at, grid XZ) + pinch zoom; 17 tes host; APK 1.248.238 B |
 
 Cara unduh artefak: `gh run download <run-id> -n zmodeler2-native-port-debug -D /tmp/apkout`.
 
