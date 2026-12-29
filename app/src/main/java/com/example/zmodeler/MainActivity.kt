@@ -88,7 +88,6 @@ class MainActivity : Activity() {
         status.text = statusText()
         status.setPadding(0, 4, 0, 8)
         viewport = ZmSurfaceView()
-        viewport.setEGLConfigChooser(8, 8, 8, 8, 16, 0)
         viewport.setOnTouchListener { _, event ->
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> { lastX = event.x; lastY = event.y; twoFinger = false; true }
@@ -236,7 +235,11 @@ class MainActivity : Activity() {
 
     private inner class ZmSurfaceView : GLSurfaceView(this@MainActivity) {
         init {
+            // Order matters: GLSurfaceView throws "setRenderer has already been called"
+            // if any EGL chooser is configured after setRenderer().
             setEGLContextClientVersion(3)
+            setEGLConfigChooser(8, 8, 8, 8, 16, 0)
+            Diagnostics.line("gl", "EGL config chooser set (r8g8b8a8 depth16 stencil0), context ES3")
             setRenderer(object : Renderer {
                 override fun onSurfaceCreated(gl: javax.microedition.khronos.opengles.GL10?, config: javax.microedition.khronos.egl.EGLConfig?) {
                     try {
