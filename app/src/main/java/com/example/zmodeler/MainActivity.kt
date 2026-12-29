@@ -30,7 +30,7 @@ class MainActivity : Activity() {
 
     private fun buildUi() {
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(10, 10, 10, 10) }
-        status = TextView(this).apply { text = nativeStatus(); setPadding(0, 4, 0, 4) }
+        status = TextView(this).apply { text = "Native editor starting..."; setPadding(0, 4, 0, 4) }
         viewport = ZmSurfaceView()
         viewport.setEGLConfigChooser(8, 8, 8, 8, 16, 0)
         viewport.setOnTouchListener { _, event ->

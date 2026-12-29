@@ -1,6 +1,6 @@
 # ZModeler2 Android Native Port — Continuation State
 
-Last updated: 2026-12-27
+Last updated: 2026-12-29 (native layer ported from C++ to Rust)
 
 ## User decision
 
@@ -12,7 +12,7 @@ The project uses **Hybrid Native Reimplementation**. Do not use or reintroduce:
 - Windows emulation
 - compatibility layers for executing the original EXE
 
-Target: native ARM64 Android 10+, tested first on Snapdragon 665. Kotlin is used for Android UI; C++ through Android NDK is used for the native engine; rendering starts with OpenGL ES. All builds must run through GitHub Actions because the user works from an Android phone.
+Target: native ARM64 Android 10+, tested first on Snapdragon 665. Kotlin is used for Android UI; the native engine is written in **Rust** (decided 2026-12-29, replacing the C++20/NDK engine); rendering uses OpenGL ES 3. All builds must run through GitHub Actions because the user works from an Android phone.
 
 ## Original artifact
 
@@ -76,11 +76,14 @@ Important files:
 - `RE_STATUS.md` — verified RE facts, current limitations, and required probes.
 - `re_inventory.json` — complete PE inventory.
 - `app/` — Android Gradle/Kotlin application with an OpenGL ES viewport and OBJ document picker.
-- `native/CMakeLists.txt` — NDK/CMake configuration.
-- `native/zmodeler_native.cpp` — JNI native renderer, camera controls, and OBJ bridge.
-- `native/zmodeler_core.hpp` — scene/mesh types and demo scene factory.
-- `native/zmodeler_core.cpp` — validated OBJ import/export implementation with groups, triangulation, and negative indices.
-- `native/zmodeler_core_test.cpp` — native OBJ round-trip test.
+- `native/rust/Cargo.toml` — crate `zmodeler_native` (cdylib + rlib), `jni = "0.21"`.
+- `native/rust/src/core.rs` — scene/mesh types, demo cube, validated OBJ import/export (groups, fan triangulation, negative indices).
+- `native/rust/src/render.rs` — camera maths (orbit/pan/zoom limits) and CPU vertex builder (grid + mesh, triangle/wireframe).
+- `native/rust/src/gl.rs` — OpenGL ES 3 renderer via raw `GLESv3` FFI + `__android_log_print` (Android only).
+- `native/rust/src/gl_stub.rs` — desktop stand-in with the same API so host builds/tests work.
+- `native/rust/src/jni_bridge.rs` — 15 JNI symbols for `MainActivity` and inner class `ZmSurfaceView` (`_00024ZmSurfaceView_*`, mangled `$`), which the earlier C++ build missed.
+- `native/rust/README.md` — layout, host test and cargo-ndk commands.
+- The previous C++ sources (`zmodeler_core.*`, `zmodeler_native.cpp`, `CMakeLists.txt`) are removed from the tree; they remain in git history.
 - `runtime/zmodeler2/` — copied original ZModeler2 files, excluding temporary `Autosave`, `Install`, and `Updates` folders.
 - `.github/workflows/build.yml` — GitHub Actions Android build using JDK 17, Android SDK 35, build tools 35.0.0, and NDK 27.2.12479018.
 
@@ -88,11 +91,15 @@ Important files:
 
 - Native ARM64 project scaffold.
 - Kotlin launcher and Android Storage Access Framework file picker.
-- CMake native library build wiring.
-- Basic `Scene`, `Mesh`, `Vec3`, `UV`, `Face` data structures.
-- OBJ import/export, including multiple meshes and triangle faces.
-- Native round-trip test source.
-- GitHub Actions workflow for APK build.
+- Rust native engine (port of the previous C++ layer):
+  - `Scene`, `Mesh`, `Vec3`, `Uv`, `Face` data structures and demo cube.
+  - OBJ import/export with groups, fan triangulation, negative indices, validation.
+  - Camera maths and CPU vertex building (84-vertex grid, 12-triangle demo cube).
+  - OpenGL ES 3 renderer with raw `GLESv3` FFI, ES 3.00 shaders, program/VBO lifecycle.
+  - 15 JNI entry points, including the `ZmSurfaceView` inner-class symbols.
+- 14 host-side Rust tests, all passing (`cargo test` in `native/rust`).
+- GitHub Actions workflow: `cargo test` → `cargo-ndk -t arm64-v8a` → `gradle :app:assembleDebug`.
+- Verified on host only: `cargo test` 14/14, release `libzmodeler_native.so` built, 15 `Java_com_example_zmodeler_*` symbols exported.
 
 OBJ is only an early test fixture. It is not the final compatibility target.
 
@@ -101,7 +108,8 @@ OBJ is only an early test fixture. It is not the final compatibility target.
 - No complete ZModeler2 project-format reader/writer.
 - No verified ZModeler2 scene graph reconstruction.
 - No verified host-to-plugin ABI.
-- No decompiled function map for x86 modules.
+- No decompiled function map for x86 modules (Ghidra 12.2 via REA is now installed and can analyze `ZModeler2.exe`; analysis yields 9,218 procedures for the main EXE, but no per-module map has been written yet).
+- Android-side build/Run of the Rust `.so` is not verified on a device yet; only host cargo tests and host JNI-symbol export are verified.
 - No reconstructed Services behavior.
 - No reconstructed Plugins behavior.
 - No reconstructed Filters beyond filename classification.

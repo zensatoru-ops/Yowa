@@ -1,0 +1,20 @@
+[package]
+name = "zmodeler_native"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.77"
+description = "ZModeler2 Android native port — Rust core, JNI bridge and OpenGL ES 3 renderer"
+license = "MIT"
+
+[lib]
+name = "zmodeler_native"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"

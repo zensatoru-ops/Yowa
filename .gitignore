@@ -1,0 +1,10 @@
+# Rust build output
+native/rust/target/
+
+# Android build output
+app/build/
+.gradle/
+app/src/main/jniLibs/
+
+# Local tool state
+*.log
