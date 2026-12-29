@@ -1,16 +1,22 @@
 package com.example.zmodeler
 
 import android.app.Activity
+import android.app.AlertDialog
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.opengl.GLSurfaceView
-import android.opengl.GLES20
+import android.os.Build
 import android.os.Bundle
-import android.widget.Toast
+import android.text.InputType
 import android.view.MotionEvent
 import android.widget.Button
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
+import android.widget.Toast
 import java.io.File
 
 class MainActivity : Activity() {
@@ -19,18 +25,62 @@ class MainActivity : Activity() {
     private var lastX = 0f
     private var lastY = 0f
     private var twoFinger = false
+    private var nativeLoaded = false
 
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
-        try { System.loadLibrary("zmodeler_native") } catch (error: UnsatisfiedLinkError) {
+        Diagnostics.init(this)
+        installCrashHandler()
+        logDevice()
+        Diagnostics.line("app", "onCreate")
+
+        status = TextView(this)
+        try {
+            System.loadLibrary("zmodeler_native")
+            nativeLoaded = true
+            Diagnostics.line("native", "loadLibrary ok: ${nativeStatus()}")
+        } catch (error: Throwable) {
+            nativeLoaded = false
+            Diagnostics.line("native", "loadLibrary FAILED: $error")
             Toast.makeText(this, "Native engine unavailable: ${error.message}", Toast.LENGTH_LONG).show()
         }
         buildUi()
+        showPreviousCrashIfAny()
+    }
+
+    private fun installCrashHandler() {
+        val previous = Thread.getDefaultUncaughtExceptionHandler()
+        Thread.setDefaultUncaughtExceptionHandler { thread, error ->
+            Diagnostics.recordCrash(applicationContext, error)
+            previous?.uncaughtException(thread, error)
+        }
+    }
+
+    private fun logDevice() {
+        Diagnostics.line(
+            "device",
+            "${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} (SDK ${Build.VERSION.SDK_INT}), " +
+                "abis=${Build.SUPPORTED_ABIS.joinToString(",")}"
+        )
+    }
+
+    private fun showPreviousCrashIfAny() {
+        val previousCrash = Diagnostics.readPreviousCrash(this)
+        if (previousCrash == null) {
+            Diagnostics.line("app", "tidak ada crash sebelumnya")
+            return
+        }
+        Diagnostics.block("CRASH SEBELUMNYA", previousCrash)
+        status.text = "Crash sebelumnya terdeteksi — tekan Logs untuk lihat detail"
     }
 
     private fun buildUi() {
-        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(10, 10, 10, 10) }
-        status = TextView(this).apply { text = "Native editor starting..."; setPadding(0, 4, 0, 4) }
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(10, 10, 10, 10)
+        }
+        status.text = statusText()
+        status.setPadding(0, 4, 0, 8)
         viewport = ZmSurfaceView()
         viewport.setEGLConfigChooser(8, 8, 8, 8, 16, 0)
         viewport.setOnTouchListener { _, event ->
@@ -55,17 +105,76 @@ class MainActivity : Activity() {
         row2.addView(button("Wireframe") { nativeToggleWireframe() })
         row2.addView(button("Zoom +") { nativeZoom(-35f) })
         row2.addView(button("Zoom -") { nativeZoom(35f) })
+        val row3 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        row3.addView(button("Logs") { showLogs() })
+        row3.addView(button("Share logs") { shareLogs() })
         root.addView(status)
         root.addView(viewport, LinearLayout.LayoutParams(-1, 0, 1f))
         root.addView(row1)
         root.addView(row2)
+        root.addView(row3)
         setContentView(root)
     }
+
+    private fun statusText(): String =
+        if (nativeLoaded) "Native ARM64 engine siap — tekan Logs untuk log" else "Native engine TIDAK termuat — tekan Logs"
 
     private fun button(label: String, action: () -> Unit) = Button(this).apply {
         text = label
         setOnClickListener { action() }
     }
+
+    // ---------------------------------------------------------------- logs ---
+
+    private fun collectLogs(): String {
+        val nativeLog = if (!nativeLoaded) {
+            "native library not loaded"
+        } else runCatching { nativeDrainLog() }.getOrElse { "nativeDrainLog error: $it" }
+        val extra = StringBuilder()
+        if (nativeLog.isNotBlank()) extra.append("----- NATIVE (Rust) -----\n").append(nativeLog.trim()).append("\n")
+        return Diagnostics.dump() + "\n" + extra
+    }
+
+    private fun showLogs() {
+        val text = TextView(this).apply {
+            typeface = android.graphics.Typeface.MONOSPACE
+            setTextIsSelectable(true)
+            setInputType(InputType.TYPE_NULL)
+            textSize = 10f
+            setText(collectLogs())
+            setPadding(24, 24, 24, 24)
+        }
+        val scroll = ScrollView(this).apply {
+            addView(text)
+            layoutParams = LinearLayout.LayoutParams(-1, 0, 1f)
+        }
+        AlertDialog.Builder(this)
+            .setTitle("Logs")
+            .setView(scroll)
+            .setPositiveButton("Copy") { _, _ ->
+                copyToClipboard(collectLogs())
+                Toast.makeText(this, "Logs disalin", Toast.LENGTH_SHORT).show()
+            }
+            .setNeutralButton("Share") { _, _ -> shareLogs() }
+            .setNegativeButton("Close", null)
+            .show()
+    }
+
+    private fun copyToClipboard(content: String) {
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+        manager.setPrimaryClip(ClipData.newPlainText("ZModeler logs", content))
+    }
+
+    private fun shareLogs() {
+        val intent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, "ZModeler2 Android logs")
+            putExtra(Intent.EXTRA_TEXT, collectLogs())
+        }
+        startActivity(Intent.createChooser(intent, "Share logs"))
+    }
+
+    // ------------------------------------------------------------ file IO ---
 
     private fun openObj() {
         startActivityForResult(Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
@@ -76,7 +185,11 @@ class MainActivity : Activity() {
 
     private fun saveObj() {
         val file = File(cacheDir, "zmodeler-scene.obj")
-        status.text = if (nativeSaveObj(file.absolutePath)) "Saved OBJ: ${file.absolutePath}" else "OBJ save failed"
+        val ok = runCatching { nativeSaveObj(file.absolutePath) }.getOrElse {
+            Diagnostics.line("io", "saveObj exception: $it"); false
+        }
+        Diagnostics.line("io", "saveObj ok=$ok path=${file.absolutePath}")
+        status.text = if (ok) "Saved OBJ: ${file.absolutePath}" else "OBJ save failed"
     }
 
     @Deprecated("Activity result API")
@@ -86,12 +199,23 @@ class MainActivity : Activity() {
         val uri: Uri = data?.data ?: return
         val file = File(cacheDir, "opened.obj")
         val input = contentResolver.openInputStream(uri)
-        if (input == null) { status.text = "Cannot read selected document"; return }
+        if (input == null) {
+            Diagnostics.line("io", "openInputStream null for $uri")
+            status.text = "Cannot read selected document"
+            return
+        }
         input.use { source -> file.outputStream().use { destination -> source.copyTo(destination) } }
-        status.text = if (nativeLoadObj(file.absolutePath)) "Loaded OBJ: $uri" else "OBJ load failed"
+        val ok = runCatching { nativeLoadObj(file.absolutePath) }.getOrElse {
+            Diagnostics.line("io", "loadObj exception: $it"); false
+        }
+        Diagnostics.line("io", "loadObj ok=$ok uri=$uri")
+        status.text = if (ok) "Loaded OBJ: $uri" else "OBJ load failed"
     }
 
+    // --------------------------------------------------------------- JNI ----
+
     private external fun nativeStatus(): String
+    private external fun nativeDrainLog(): String
     private external fun nativeOrbit(dx: Float, dy: Float)
     private external fun nativePan(dx: Float, dy: Float)
     private external fun nativeZoom(amount: Float)
@@ -105,12 +229,38 @@ class MainActivity : Activity() {
         init {
             setEGLContextClientVersion(3)
             setRenderer(object : Renderer {
-                override fun onSurfaceCreated(gl: javax.microedition.khronos.opengles.GL10?, config: javax.microedition.khronos.egl.EGLConfig?) = nativeSurfaceCreated()
-                override fun onSurfaceChanged(gl: javax.microedition.khronos.opengles.GL10?, width: Int, height: Int) = nativeSurfaceChanged(width, height)
-                override fun onDrawFrame(gl: javax.microedition.khronos.opengles.GL10?) = nativeDrawFrame()
+                override fun onSurfaceCreated(gl: javax.microedition.khronos.opengles.GL10?, config: javax.microedition.khronos.egl.EGLConfig?) {
+                    try {
+                        nativeSurfaceCreated()
+                        Diagnostics.line("gl", "onSurfaceCreated ok")
+                    } catch (error: Throwable) {
+                        Diagnostics.line("gl", "onSurfaceCreated FAILED: $error")
+                        throw error
+                    }
+                }
+
+                override fun onSurfaceChanged(gl: javax.microedition.khronos.opengles.GL10?, width: Int, height: Int) {
+                    try {
+                        nativeSurfaceChanged(width, height)
+                        Diagnostics.line("gl", "onSurfaceChanged ${width}x$height")
+                    } catch (error: Throwable) {
+                        Diagnostics.line("gl", "onSurfaceChanged FAILED: $error")
+                        throw error
+                    }
+                }
+
+                override fun onDrawFrame(gl: javax.microedition.khronos.opengles.GL10?) {
+                    try {
+                        nativeDrawFrame()
+                    } catch (error: Throwable) {
+                        Diagnostics.line("gl", "onDrawFrame FAILED: $error")
+                        throw error
+                    }
+                }
             })
             renderMode = RENDERMODE_CONTINUOUSLY
         }
+
         private external fun nativeSurfaceCreated()
         private external fun nativeSurfaceChanged(width: Int, height: Int)
         private external fun nativeDrawFrame()

@@ -86,14 +86,38 @@ extern "C" {
 
 const LOG_TAG: &str = "ZModelerNative";
 const LOG_PRIO_ERROR: c_int = 6;
+const MAX_LOG_LINES: usize = 200;
+
+/// Ring buffer mirrored to logcat and drained by `MainActivity.nativeDrainLog()`.
+static LOG_LINES: Mutex<Vec<String>> = Mutex::new(Vec::new());
 
 fn log_error(message: &str) {
+    if let Ok(mut lines) = LOG_LINES.lock() {
+        lines.push(message.to_string());
+        while lines.len() > MAX_LOG_LINES {
+            lines.remove(0);
+        }
+    }
     if let (Ok(tag), Ok(fmt), Ok(msg)) = (
         CString::new(LOG_TAG),
         CString::new("%s"),
         CString::new(message.replace('\0', " ")),
     ) {
-        let _ = unsafe { __android_log_print(LOG_PRIO_ERROR, tag.as_ptr(), fmt.as_ptr(), msg.as_ptr()) };
+        let _ = unsafe {
+            __android_log_print(LOG_PRIO_ERROR, tag.as_ptr(), fmt.as_ptr(), msg.as_ptr())
+        };
+    }
+}
+
+/// Return and clear the buffered native log lines (one per line).
+pub fn drain_log() -> String {
+    match LOG_LINES.lock() {
+        Ok(mut lines) => {
+            let text = lines.join("\n");
+            lines.clear();
+            text
+        }
+        Err(_) => String::new(),
     }
 }
 
@@ -221,6 +245,10 @@ impl Engine {
             self.vbo = vbo;
             glEnable(GL_DEPTH_TEST);
             glClearColor(0.07, 0.08, 0.1, 1.0);
+            log_error(&format!(
+                "surface created: program={} vbo={}",
+                self.program, self.vbo
+            ));
         }
     }
 
@@ -284,6 +312,10 @@ pub fn surface_changed(width: i32, height: i32) {
     with_engine(|engine| {
         engine.width = width.max(1);
         engine.height = height.max(1);
+        log_error(&format!(
+            "surface changed: {}x{}",
+            engine.width, engine.height
+        ));
         unsafe { glViewport(0, 0, engine.width, engine.height) }
     });
 }
@@ -319,11 +351,14 @@ pub fn toggle_wireframe() {
 pub fn load_obj(path: &str) -> bool {
     match core::import_obj(path) {
         Ok(scene) => {
+            let meshes = scene.meshes.len();
+            let faces: usize = scene.meshes.iter().map(|m| m.faces.len()).sum();
             with_engine(|engine| engine.scene = scene);
+            log_error(&format!("OBJ loaded: {path} ({meshes} mesh, {faces} face)"));
             true
         }
         Err(error) => {
-            log_error(&format!("OBJ load failed: {error}"));
+            log_error(&format!("OBJ load failed: {path}: {error}"));
             false
         }
     }
@@ -331,9 +366,12 @@ pub fn load_obj(path: &str) -> bool {
 
 pub fn save_obj(path: &str) -> bool {
     with_engine(|engine| match core::export_obj(path, &engine.scene) {
-        Ok(()) => true,
+        Ok(()) => {
+            log_error(&format!("OBJ saved: {path}"));
+            true
+        }
         Err(error) => {
-            log_error(&format!("OBJ save failed: {error}"));
+            log_error(&format!("OBJ save failed: {path}: {error}"));
             false
         }
     })

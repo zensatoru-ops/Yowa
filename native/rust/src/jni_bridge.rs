@@ -36,6 +36,15 @@ pub extern "system" fn Java_com_example_zmodeler_MainActivity_nativeStatus<'loca
 }
 
 #[no_mangle]
+pub extern "system" fn Java_com_example_zmodeler_MainActivity_nativeDrainLog<'local>(
+    mut env: JNIEnv<'local>,
+    _this: JObject<'local>,
+) -> jstring {
+    let text = gl::drain_log();
+    java_string(&mut env, &text)
+}
+
+#[no_mangle]
 pub extern "system" fn Java_com_example_zmodeler_MainActivity_nativeOrbit(
     _env: JNIEnv,
     _this: JObject,

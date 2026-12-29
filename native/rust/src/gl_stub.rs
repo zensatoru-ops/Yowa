@@ -31,6 +31,25 @@ impl Default for Engine {
 }
 
 static ENGINE: Mutex<Option<Engine>> = Mutex::new(None);
+static LOG_LINES: Mutex<Vec<String>> = Mutex::new(Vec::new());
+
+fn log(message: &str) {
+    if let Ok(mut lines) = LOG_LINES.lock() {
+        lines.push(message.to_string());
+    }
+}
+
+/// Return and clear the buffered log lines (host stub parity with `gl.rs`).
+pub fn drain_log() -> String {
+    match LOG_LINES.lock() {
+        Ok(mut lines) => {
+            let text = lines.join("\n");
+            lines.clear();
+            text
+        }
+        Err(_) => String::new(),
+    }
+}
 
 fn with_engine<T>(f: impl FnOnce(&mut Engine) -> T) -> T {
     let mut guard = ENGINE
@@ -52,6 +71,10 @@ pub fn surface_changed(width: i32, height: i32) {
     with_engine(|engine| {
         engine.width = width.max(1);
         engine.height = height.max(1);
+        log(&format!(
+            "surface changed: {}x{}",
+            engine.width, engine.height
+        ));
     });
 }
 
@@ -87,9 +110,13 @@ pub fn load_obj(path: &str) -> bool {
     match core::import_obj(path) {
         Ok(scene) => {
             with_engine(|engine| engine.scene = scene);
+            log(&format!("OBJ loaded: {path}"));
             true
         }
-        Err(_) => false,
+        Err(error) => {
+            log(&format!("OBJ load failed: {path}: {error}"));
+            false
+        }
     }
 }
 
