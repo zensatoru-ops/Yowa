@@ -1,6 +1,12 @@
 package com.example.zmodeler
 
+import android.content.ContentUris
+import android.content.ContentValues
 import android.content.Context
+import android.net.Uri
+import android.os.Build
+import android.os.Environment
+import android.provider.MediaStore
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Collections
@@ -64,4 +70,53 @@ object Diagnostics {
     fun clearPreviousCrash(context: Context) {
         runCatching { crashFile(context).delete() }
     }
+
+    // ------------------------------------------------------------ export ---
+
+    /**
+     * Copy the log text somewhere the user can open with a file manager:
+     * Android 10+ -> MediaStore Downloads (`Download/zmodeler-log.txt`),
+     * older devices -> app external downloads folder.
+     * Returns a human-readable location or an error message.
+     */
+    fun exportLog(context: Context, text: String): String = runCatching {
+        val name = "zmodeler-log.txt"
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            val resolver = context.contentResolver
+            val collection = MediaStore.Downloads.EXTERNAL_CONTENT_URI
+            var uri: Uri? = null
+            resolver.query(
+                collection,
+                arrayOf(MediaStore.MediaColumns._ID, MediaStore.MediaColumns.DISPLAY_NAME),
+                null,
+                null,
+                null
+            )?.use { cursor ->
+                val idColumn = cursor.getColumnIndex(MediaStore.MediaColumns._ID)
+                val nameColumn = cursor.getColumnIndex(MediaStore.MediaColumns.DISPLAY_NAME)
+                while (cursor.moveToNext()) {
+                    if (cursor.getString(nameColumn) == name) {
+                        uri = ContentUris.withAppendedId(collection, cursor.getLong(idColumn))
+                        break
+                    }
+                }
+            }
+            if (uri == null) {
+                val values = ContentValues().apply {
+                    put(MediaStore.MediaColumns.DISPLAY_NAME, name)
+                    put(MediaStore.MediaColumns.MIME_TYPE, "text/plain")
+                    put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS)
+                }
+                uri = resolver.insert(collection, values)
+            }
+            val target = uri ?: return@runCatching "gagal: MediaStore tidak mengizinkan"
+            resolver.openOutputStream(target, "wt")?.use { it.write(text.toByteArray()) }
+            "Download/$name"
+        } else {
+            val dir = context.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS) ?: context.filesDir
+            val file = File(dir, name)
+            file.writeText(text)
+            file.absolutePath
+        }
+    }.getOrElse { "gagal export: $it" }
 }

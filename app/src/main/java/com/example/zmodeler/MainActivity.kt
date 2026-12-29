@@ -33,6 +33,8 @@ class MainActivity : Activity() {
         installCrashHandler()
         logDevice()
         Diagnostics.line("app", "onCreate")
+        // Early flush: if loadLibrary (or anything below) hard-crashes, the file exists.
+        Diagnostics.exportLog(this, Diagnostics.dump())
 
         status = TextView(this)
         try {
@@ -46,12 +48,16 @@ class MainActivity : Activity() {
         }
         buildUi()
         showPreviousCrashIfAny()
+        val logLocation = Diagnostics.exportLog(this, collectLogs())
+        Diagnostics.line("app", "log exported: $logLocation")
     }
 
     private fun installCrashHandler() {
         val previous = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, error ->
             Diagnostics.recordCrash(applicationContext, error)
+            // Also drop the log somewhere the user can open with a file manager.
+            Diagnostics.exportLog(applicationContext, Diagnostics.dump())
             previous?.uncaughtException(thread, error)
         }
     }
@@ -136,12 +142,15 @@ class MainActivity : Activity() {
     }
 
     private fun showLogs() {
+        val wholeLog = collectLogs()
+        val where = Diagnostics.exportLog(this, wholeLog)
+        Toast.makeText(this, "Log juga tersimpan di: $where", Toast.LENGTH_LONG).show()
         val text = TextView(this).apply {
             typeface = android.graphics.Typeface.MONOSPACE
             setTextIsSelectable(true)
             setInputType(InputType.TYPE_NULL)
             textSize = 10f
-            setText(collectLogs())
+            setText(wholeLog)
             setPadding(24, 24, 24, 24)
         }
         val scroll = ScrollView(this).apply {
