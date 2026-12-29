@@ -99,7 +99,9 @@ Important files:
   - 15 JNI entry points, including the `ZmSurfaceView` inner-class symbols.
 - 14 host-side Rust tests, all passing (`cargo test` in `native/rust`).
 - GitHub Actions workflow: `cargo test` → `cargo-ndk -t arm64-v8a` → `gradle :app:assembleDebug`.
-- Verified on host only: `cargo test` 14/14, release `libzmodeler_native.so` built, 15 `Java_com_example_zmodeler_*` symbols exported.
+- Verified on host (aarch64 Linux): `cargo test` 14/14, `cargo check --target aarch64-linux-android`, release `libzmodeler_native.so`, 15 `Java_com_example_zmodeler_*` symbols exported.
+- Verified in GitHub Actions run 52524021464 (success): `cargo test --locked` → `cargo-ndk -t arm64-v8a` → 15 JNI symbols confirmed in the Android `.so` → `:app:assembleDebug` BUILD SUCCESSFUL → artifact `zmodeler2-native-port-debug` (app-debug.apk contains `lib/arm64-v8a/libzmodeler_native.so`, 406,992 bytes).
+- Not yet verified: installing/running that APK on the Snapdragon 665 device (no on-device test yet).
 
 OBJ is only an early test fixture. It is not the final compatibility target.
 
