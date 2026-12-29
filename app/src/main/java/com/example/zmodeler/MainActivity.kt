@@ -25,7 +25,16 @@ class MainActivity : Activity() {
     private var lastX = 0f
     private var lastY = 0f
     private var twoFinger = false
+    private var lastSpan = 0f
     private var nativeLoaded = false
+
+    /** Distance between the first two pointers, or 0 when only one is down. */
+    private fun spanOf(event: MotionEvent): Float {
+        if (event.pointerCount < 2) return 0f
+        val dx = event.getX(0) - event.getX(1)
+        val dy = event.getY(0) - event.getY(1)
+        return kotlin.math.sqrt(dx * dx + dy * dy)
+    }
 
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
@@ -90,14 +99,41 @@ class MainActivity : Activity() {
         viewport = ZmSurfaceView()
         viewport.setOnTouchListener { _, event ->
             when (event.actionMasked) {
-                MotionEvent.ACTION_DOWN -> { lastX = event.x; lastY = event.y; twoFinger = false; true }
-                MotionEvent.ACTION_POINTER_DOWN -> { twoFinger = true; true }
-                MotionEvent.ACTION_MOVE -> {
-                    if (twoFinger || event.pointerCount > 1) nativePan(event.x - lastX, event.y - lastY)
-                    else nativeOrbit(event.x - lastX, event.y - lastY)
-                    lastX = event.x; lastY = event.y; true
+                MotionEvent.ACTION_DOWN -> {
+                    lastX = event.x; lastY = event.y; lastSpan = 0f; twoFinger = false; true
                 }
-                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> { twoFinger = false; true }
+                MotionEvent.ACTION_POINTER_DOWN -> {
+                    twoFinger = event.pointerCount > 1
+                    lastX = event.getX(0); lastY = event.getY(0)
+                    lastSpan = spanOf(event)
+                    Diagnostics.line("touch", "pointer down, count=${event.pointerCount}")
+                    true
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    val x = event.getX(0)
+                    val y = event.getY(0)
+                    if (event.pointerCount > 1) {
+                        // Two fingers: drag pans, spread/pinch zooms.
+                        nativePan(x - lastX, y - lastY)
+                        val span = spanOf(event)
+                        if (lastSpan > 0f && span > 0f) nativeZoom((lastSpan - span) * 0.8f)
+                        lastSpan = span
+                    } else {
+                        nativeOrbit(x - lastX, y - lastY)
+                    }
+                    lastX = x; lastY = y; true
+                }
+                MotionEvent.ACTION_POINTER_UP -> {
+                    twoFinger = false
+                    lastSpan = 0f
+                    // Continue from the remaining finger so the view does not jump.
+                    val remaining = if (event.actionIndex == 0) 1 else 0
+                    if (event.pointerCount > 1) {
+                        lastX = event.getX(remaining); lastY = event.getY(remaining)
+                    }
+                    true
+                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> { twoFinger = false; lastSpan = 0f; true }
                 else -> true
             }
         }

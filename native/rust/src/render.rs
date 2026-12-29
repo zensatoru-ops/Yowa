@@ -1,11 +1,18 @@
 //! Camera maths and CPU-side vertex building (pure Rust, host-testable).
 //!
-//! Mirrors the OpenGL ES 3 viewport maths from the original C++ implementation
-//! (`native/zmodeler_native.cpp`) so the visual result does not change.
+//! 2026-12-30: replaced the inherited C++ "pseudo" projection/view (which made
+//! the viewport look skewed) with a standard OpenGL perspective matrix and a
+//! proper look-at orbit camera. Grid now lies flat on the XZ plane (y = 0).
 
 use crate::core::Scene;
 
+/// 21 lines per axis * 2 axes * 2 vertices per line.
 pub const GRID_VERTICES: i32 = 84;
+
+/// Vertical field of view in radians (45 degrees).
+pub const FIELD_OF_VIEW: f32 = std::f32::consts::FRAC_PI_4;
+pub const NEAR: f32 = 0.1;
+pub const FAR: f32 = 100.0;
 
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Camera {
@@ -52,6 +59,16 @@ impl Camera {
     pub fn reset(&mut self) {
         *self = Camera::default();
     }
+
+    /// Eye position orbiting the origin at `distance`.
+    pub fn eye(&self) -> [f32; 3] {
+        let cp = self.pitch.cos();
+        [
+            self.distance * cp * self.yaw.sin(),
+            self.distance * self.pitch.sin(),
+            self.distance * cp * self.yaw.cos(),
+        ]
+    }
 }
 
 pub fn identity() -> [f32; 16] {
@@ -78,42 +95,70 @@ pub fn mul(a: &[f32; 16], b: &[f32; 16]) -> [f32; 16] {
     out
 }
 
+/// Standard OpenGL perspective projection (column-major).
 pub fn projection(aspect: f32) -> [f32; 16] {
+    let aspect = if aspect.is_finite() && aspect > 0.0 {
+        aspect
+    } else {
+        1.0
+    };
+    let f = 1.0 / (FIELD_OF_VIEW * 0.5).tan();
     let mut m = [0.0f32; 16];
-    let f = 1.0 / (0.5f32).tan();
     m[0] = f / aspect;
     m[5] = f;
-    m[10] = -1.001;
+    m[10] = (FAR + NEAR) / (NEAR - FAR);
     m[11] = -1.0;
-    m[14] = -0.2001;
+    m[14] = (2.0 * FAR * NEAR) / (NEAR - FAR);
     m
 }
 
-pub fn view(camera: &Camera) -> [f32; 16] {
-    let cp = camera.pitch.cos();
-    let ex = camera.distance * cp * camera.yaw.sin();
-    let ey = camera.distance * camera.pitch.sin();
-    let ez = camera.distance * cp * camera.yaw.cos();
-    let l = (ex * ex + ey * ey + ez * ez).sqrt();
-    let (fx, fy, fz) = (-ex / l, -ey / l, -ez / l);
-    let (sx, sz) = (fz, -fx);
-    let sl = (sx * sx + sz * sz).sqrt();
-    let (rx, rz) = (sx / sl, sz / sl);
-    let ux = -rz * fy;
-    let uy = rz * fx - rx * fz;
-    let uz = rx * fy;
+fn cross(a: [f32; 3], b: [f32; 3]) -> [f32; 3] {
+    [
+        a[1] * b[2] - a[2] * b[1],
+        a[2] * b[0] - a[0] * b[2],
+        a[0] * b[1] - a[1] * b[0],
+    ]
+}
 
-    let mut m = identity();
-    m[0] = rx;
-    m[8] = rz;
-    m[1] = ux;
-    m[5] = uy;
-    m[9] = uz;
-    m[2] = -fx;
-    m[6] = -fy;
-    m[10] = -fz;
-    m[12] = camera.pan_x;
-    m[13] = camera.pan_y;
+fn dot(a: [f32; 3], b: [f32; 3]) -> f32 {
+    a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+}
+
+fn normalize(v: [f32; 3]) -> [f32; 3] {
+    let len = (v[0] * v[0] + v[1] * v[1] + v[2] * v[2]).sqrt();
+    if len > 1e-6 {
+        [v[0] / len, v[1] / len, v[2] / len]
+    } else {
+        [0.0, 0.0, -1.0]
+    }
+}
+
+/// Look-at orbit view matrix: eye orbits the origin, target is the origin,
+/// screen-space pan is added as a view translation.
+pub fn view(camera: &Camera) -> [f32; 16] {
+    let eye = camera.eye();
+    let forward = normalize([-eye[0], -eye[1], -eye[2]]);
+    let up = [0.0f32, 1.0, 0.0];
+    let right = normalize(cross(forward, up));
+    let true_up = cross(right, forward);
+
+    let mut m = [0.0f32; 16];
+    m[0] = right[0];
+    m[4] = right[1];
+    m[8] = right[2];
+    m[12] = -dot(right, eye) + camera.pan_x;
+
+    m[1] = true_up[0];
+    m[5] = true_up[1];
+    m[9] = true_up[2];
+    m[13] = -dot(true_up, eye) + camera.pan_y;
+
+    m[2] = -forward[0];
+    m[6] = -forward[1];
+    m[10] = -forward[2];
+    m[14] = dot(forward, eye);
+
+    m[15] = 1.0;
     m
 }
 
@@ -122,18 +167,30 @@ pub fn mvp(camera: &Camera, width: i32, height: i32) -> [f32; 16] {
     mul(&projection(aspect), &view(camera))
 }
 
+/// Transform an xyz point by a column-major matrix, returning clip-space xyzw.
+pub fn transform_point(m: &[f32; 16], point: [f32; 3]) -> [f32; 4] {
+    let [x, y, z] = point;
+    [
+        m[0] * x + m[4] * y + m[8] * z + m[12],
+        m[1] * x + m[5] * y + m[9] * z + m[13],
+        m[2] * x + m[6] * y + m[10] * z + m[14],
+        m[3] * x + m[7] * y + m[11] * z + m[15],
+    ]
+}
+
 fn push_line(vertices: &mut Vec<f32>, a: [f32; 3], b: [f32; 3]) {
     vertices.extend_from_slice(&[a[0], a[1], a[2], b[0], b[1], b[2]]);
 }
 
-/// Build the interleaved xyz vertex buffer: optional ground grid followed by
-/// the scene geometry (triangles, or line segments when wireframe is on).
+/// Build the interleaved xyz vertex buffer: optional ground grid (XZ plane)
+/// followed by the scene geometry (triangles, or line segments when wireframe).
 pub fn build_vertices(scene: &Scene, wireframe: bool, show_grid: bool) -> Vec<f32> {
     let mut vertices: Vec<f32> = Vec::new();
     if show_grid {
         for i in -10..=10 {
             let t = i as f32 / 2.0;
-            push_line(&mut vertices, [t, -1.0, 0.0], [t, 1.0, 0.0]);
+            // Line along Z at x = t, and line along X at z = t; both on y = 0.
+            push_line(&mut vertices, [t, 0.0, -5.0], [t, 0.0, 5.0]);
             push_line(&mut vertices, [-5.0, 0.0, t], [5.0, 0.0, t]);
         }
     }
@@ -184,7 +241,7 @@ mod tests {
     }
 
     #[test]
-    fn camera_controls_match_cpp_limits() {
+    fn camera_controls_match_limits() {
         let mut cam = Camera::default();
         cam.orbit(100.0, 1000.0);
         approx(cam.yaw, 0.7 + 1.0);
@@ -203,11 +260,71 @@ mod tests {
     }
 
     #[test]
-    fn grid_emits_eighty_four_vertices() {
+    fn projection_is_the_standard_frustum() {
+        let m = projection(1.0);
+        let f = 1.0 / (FIELD_OF_VIEW * 0.5).tan();
+        approx(m[0], f);
+        approx(m[5], f);
+        approx(m[10], (FAR + NEAR) / (NEAR - FAR));
+        approx(m[11], -1.0);
+        approx(m[14], (2.0 * FAR * NEAR) / (NEAR - FAR));
+        assert!(m[10] < -1.0, "far plane maps to +1");
+        // Wider aspect squashes x only.
+        approx(projection(2.0)[0], f / 2.0);
+        // Degenerate aspect stays sane.
+        approx(projection(0.0)[0], f);
+    }
+
+    #[test]
+    fn view_puts_the_origin_in_front_of_the_camera() {
+        let cam = Camera::default();
+        let v = view(&cam);
+        let origin = transform_point(&v, [0.0, 0.0, 0.0]);
+        approx(origin[0], 0.0);
+        approx(origin[1], 0.0);
+        approx(origin[2], -cam.distance);
+        approx(origin[3], 1.0);
+    }
+
+    #[test]
+    fn mvp_maps_the_origin_to_clip_space_center() {
+        let cam = Camera::default();
+        let m = mvp(&cam, 1080, 1920);
+        assert!(m.iter().all(|v| v.is_finite()), "{m:?}");
+        let clip = transform_point(&m, [0.0, 0.0, 0.0]);
+        approx(clip[0], 0.0);
+        approx(clip[1], 0.0);
+        assert!(clip[3] > 0.0, "w must be positive (in front of camera)");
+        let ndc_z = clip[2] / clip[3];
+        assert!(
+            (-1.0..=1.0).contains(&ndc_z),
+            "origin must be inside frustum, z={ndc_z}"
+        );
+    }
+
+    #[test]
+    fn cube_vertex_is_visible_from_the_default_camera() {
+        let cam = Camera::default();
+        let m = mvp(&cam, 1080, 1920);
+        let clip = transform_point(&m, [1.0, 1.0, 1.0]);
+        assert!(clip[3] > 0.0);
+        let ndc = [clip[0] / clip[3], clip[1] / clip[3]];
+        assert!(
+            ndc[0].abs() <= 1.0 && ndc[1].abs() <= 1.0,
+            "corner off-screen: {ndc:?}"
+        );
+    }
+
+    #[test]
+    fn grid_is_flat_on_xz_and_has_eighty_four_vertices() {
         let scene = demo_scene();
         let vertices = build_vertices(&scene, false, true);
         let grid_floats = GRID_VERTICES as usize * 3;
         assert_eq!(vertices.len(), grid_floats + 12 * 9);
+        for vertex in 0..GRID_VERTICES as usize {
+            let y = vertices[vertex * 3 + 1];
+            approx(y, 0.0);
+        }
         let no_grid = build_vertices(&scene, false, false);
         assert_eq!(no_grid.len(), 12 * 9);
     }
@@ -218,11 +335,5 @@ mod tests {
         let vertices = build_vertices(&scene, true, false);
         // 12 faces * 3 edges * 2 vertices * 3 floats
         assert_eq!(vertices.len(), 12 * 3 * 2 * 3);
-    }
-
-    #[test]
-    fn mvp_is_finite_for_default_camera() {
-        let m = mvp(&Camera::default(), 1080, 1920);
-        assert!(m.iter().all(|v| v.is_finite()), "{m:?}");
     }
 }

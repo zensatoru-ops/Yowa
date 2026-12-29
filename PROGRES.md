@@ -1,5 +1,7 @@
 # PROGRES — ZModeler2 Android Native Port (Rust / ARM64)
 
+> Mulai 2026-12-30: dokumen utama = **`Point.md`** (konteks) dan **`Contine.md`** (progres & lanjutan).
+
 Terakhir diperbarui: 2026-12-29
 Repo: `github.com/zensatoru-ops/Yowa` (branch `main`), lokal: `/root/zmodeler-android`
 

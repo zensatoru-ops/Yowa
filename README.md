@@ -1,5 +1,7 @@
 # ZModeler2 Android Native Port (stage 2 — Rust native core)
 
+> Mulai 2026-12-30: dokumen utama = **`Point.md`** (konteks) dan **`Contine.md`** (progres & lanjutan).
+
 Native ARM64 Android reimplementation. The supplied original files under `runtime/zmodeler2` are retained as behavioral/reference artifacts only; PE modules are not executed by this project.
 
 ## Compatibility decision

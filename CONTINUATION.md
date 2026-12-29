@@ -1,5 +1,7 @@
 # ZModeler2 Android Native Port — Continuation State
 
+> Mulai 2026-12-30: dokumen utama = **`Point.md`** (konteks) dan **`Contine.md`** (progres & lanjutan).
+
 Last updated: 2026-12-29 (native layer ported from C++ to Rust)
 
 ## User decision

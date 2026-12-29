@@ -266,7 +266,6 @@ impl Engine {
             glUniformMatrix4fv(mvp_location, 1, GL_FALSE, mvp.as_ptr());
             let color_location =
                 glGetUniformLocation(self.program, b"u_color\0".as_ptr() as *const c_char);
-            glUniform4f(color_location, 0.25, 0.65, 0.95, 1.0);
 
             let vertices = render::build_vertices(&self.scene, self.wireframe, self.show_grid);
             glBindBuffer(GL_ARRAY_BUFFER, self.vbo);
@@ -282,10 +281,13 @@ impl Engine {
             let total_vertices = (vertices.len() / 3) as GlSizei;
             let grid_vertices = if self.show_grid { GRID_VERTICES } else { 0 };
             if self.show_grid {
+                // Grid: light grey, distinct from the mesh colour.
+                glUniform4f(color_location, 0.42, 0.44, 0.50, 1.0);
                 glDrawArrays(GL_LINES, 0, grid_vertices);
             }
             let mesh_vertices = total_vertices - grid_vertices;
             if mesh_vertices > 0 {
+                glUniform4f(color_location, 0.25, 0.65, 0.95, 1.0);
                 glDrawArrays(
                     if self.wireframe {
                         GL_LINES
