@@ -91,7 +91,19 @@ di HP → build Android **hanya lewat GitHub Actions**.
   (Kotlin mendeklarasikan callback di inner class `ZmSurfaceView`; `$` → `_00024`),
   plus duplikat level Activity untuk kompatibilitas.
 - **CI**: `cargo test --locked` → `cargo-ndk -t arm64-v8a` (working-directory `native/rust`)
-  → cek jumlah simbol JNI (keluaran 15) → `gradle :app:assembleDebug` → upload artefak.
+  → cek jumlah simbol JNI (keluaran 16) → `gradle :app:assembleDebug` → upload artefak.
+- **Diagnostik in-app (tanpa adb)** — `Diagnostics.kt` + `MainActivity`:
+  - handler `Thread.setDefaultUncaughtExceptionHandler` → simpan stacktrace ke
+    `filesDir/last-crash.txt`; saat app dibuka lagi crash otomatis tampil di log.
+  - buffer log 400 baris + file `filesDir/zmodeler.log`; baris info device
+    (`MANUFACTURER MODEL, Android x (SDK n), abis=...`) dan status `loadLibrary`.
+  - tombol **Logs** (dialog monospace, bisa scroll/select, Copy, Share) dan **Share logs**
+    (Intent `ACTION_SEND` teks) → log bisa dikirim ke WA/notes tanpa adb.
+  - callback renderer (`onSurfaceCreated/Changed/DrawFrame`) dibungkus try/catch + log;
+    operasi OBJ (`loadObj/saveObj`) juga dilog.
+  - Rust: ring buffer log 200 baris (`gl.rs`), `log_error` mirror ke logcat + buffer,
+    JNI `nativeDrainLog(): String` → total **16 simbol JNI**.
+  - CI run **52553816878 → success** (`app-debug.apk` 1.247.678 B, `libzmodeler_native.so` 410.544 B).
 
 ## 4. Yang BELUM (jangan diklaim selesai)
 
@@ -146,8 +158,9 @@ Inventaris lengkap: `re_inventory.json`. Laporan RE sebelumnya:
 
 ## 6. Langkah berikutnya (urutan usulan)
 
-1. **Uji APK di HP** — unduh artefak CI, install, cek kubus + grid muncul; kalau crash,
-   `adb logcat -s ZModelerNative` (atau via app logcat di Termux).
+1. **Uji APK di HP** — unduh artefak CI, install, buka app.
+   Kalau FC: buka app lagi (crash sebelumnya otomatis masuk log), tekan **Logs** → **Share logs**,
+   kirim teksnya ke chat. Tidak perlu adb.
 2. Kalau runtime OK: rapikan UI (tombol Grid/Wireframe/Zoom sudah ada), tambah pan 2 jari
    yang benar (sekarang masih pakai `lastX/lastY` untuk kedua mode).
 3. **Pembaca `.z3d`** — mulai dari yang paling sederhana: walau tanpa decompile penuh,
