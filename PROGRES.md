@@ -108,6 +108,10 @@ di HP → build Android **hanya lewat GitHub Actions**.
     Ditulis saat `onCreate` (sebelum `loadLibrary`), saat crash, dan tiap kali Logs dibuka —
     jadi tetap ada walau app langsung FC.
   - CI run **52555547121 → success** (`app-debug.apk` 1.247.678 B, classes3.dex 33.840 B).
+- **Bug crash startup diperbaiki** (dari log HP: `IllegalStateException: setRenderer has already been
+  called for this instance`): `setEGLConfigChooser(...)` harus dipanggil **sebelum** `setRenderer`.
+  Dipindah ke `ZmSurfaceView.init` (setEGLContextClientVersion → setEGLConfigChooser → setRenderer),
+  dan di-log (`gl: EGL config chooser set ...`). CI run **52629899598 → success**.
 
 ## 4. Yang BELUM (jangan diklaim selesai)
 
