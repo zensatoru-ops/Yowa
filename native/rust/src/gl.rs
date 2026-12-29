@@ -84,16 +84,16 @@ extern "C" {
     fn __android_log_print(prio: c_int, tag: *const c_char, fmt: *const c_char, ...) -> c_int;
 }
 
-const LOG_TAG: &[u8] = b"ZModelerNative\0";
+const LOG_TAG: &str = "ZModelerNative";
 const LOG_PRIO_ERROR: c_int = 6;
 
 fn log_error(message: &str) {
     if let (Ok(tag), Ok(fmt), Ok(msg)) = (
-        CString::new(LOG_TAG.trim_end_matches('\0')),
+        CString::new(LOG_TAG),
         CString::new("%s"),
         CString::new(message.replace('\0', " ")),
     ) {
-        unsafe { __android_log_print(LOG_PRIO_ERROR, tag.as_ptr(), fmt.as_ptr(), msg.as_ptr()) }
+        let _ = unsafe { __android_log_print(LOG_PRIO_ERROR, tag.as_ptr(), fmt.as_ptr(), msg.as_ptr()) };
     }
 }
 
